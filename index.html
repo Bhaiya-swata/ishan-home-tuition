@@ -13,7 +13,34 @@
 <footer><div class="wrap"><div class="four"><div><img data-img="logo" alt="Logo" style="width:75px;max-height:70px;object-fit:contain"><h3>Ishan Home Tuition</h3><p>Igniting Mind, Fostering Growth</p><p>Personalised home and online tuition for every stage of learning.</p><p>Director: Aman Kumar<br>Established: 10 August 2026</p></div><div><h3>Quick Links</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#courses">Courses</a></li><li><a href="#teachers">Our Tutors</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact Us</a></li></ul></div><div><h3>Our Services</h3><ul><li>Home Tuition</li><li>Online Tuition</li><li>Nursery to Class 12</li><li>JEE & NEET</li><li>Olympiad & NTSE preparation</li><li>Competitive Exams</li></ul></div><div><h3>Address & Contact</h3><p><i class="fa-solid fa-location-dot"></i>Patna, Bihar, India</p><p><i class="fa-solid fa-phone"></i><a href="tel:+917870641775">+91 7870641775</a></p><p><i class="fa-solid fa-phone"></i><a href="tel:+918252236565">+91 8252236565</a></p><a class="whatsapp" href="#contact"><i class="fa-brands fa-whatsapp"></i>Chat on WhatsApp</a></div></div><div class="bottom">© <span id="year"></span> Ishan Home Tuition. All rights reserved.</div></div></footer><a class="wa whatsapp" href="#contact" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 <script>
 // Paste all image URLs here. Empty values leave image slots blank.
-const IMAGES={logo:'',hero:'',poster:'',director:'',kailash:'',isha:'',teacherStudents:'',faq:'',banner:'',course1:'',course2:'',course3:'',course4:'',course5:'',course6:'',student1:'',student2:'',student3:'',student4:'',student5:''};
+const IMAGES = {
+  logo: "assets/images/Logo.jpeg",
+
+  hero: "assets/images/Teacher%20with%20Students.jpeg",
+  poster: "assets/images/Poster.jpeg",
+  banner: "assets/images/Poster.jpeg",
+
+  director: "assets/images/Aman%20Kumar.jpeg",
+  kailash: "assets/images/Kailash%20Kumar.jpeg",
+  isha: "assets/images/Isha%20Kumari.jpeg",
+
+  teacherStudents: "assets/images/Teacher%20with%20Students.jpeg",
+
+  faq: "assets/images/faq.jpg",
+
+  course1: "assets/images/course1.jpg",
+  course2: "assets/images/course2.jpg",
+  course3: "assets/images/course3.jpg",
+  course4: "assets/images/course4.jpg",
+  course5: "assets/images/course5.jpg",
+  course6: "assets/images/course6.jpg",
+
+  student1: "assets/images/student1.jpeg",
+  student2: "assets/images/student2.jpeg",
+  student3: "assets/images/student3.jpeg",
+  student4: "assets/images/student4.jpeg",
+  student5: "assets/images/student5.jpeg"
+};
 const colors=['#16b8b8','#ef5879','#7055e8','#f5a23c'];
 const features=[['house','Home Tuition','Personalised classes at home'],['laptop','Online Tuition','One-on-one live classes'],['book-open','School Programmes','Nursery to Class 12'],['graduation-cap','Competitive Exams','JEE, NEET and more']];
 document.querySelector('#features').innerHTML=features.map((x,i)=>`<article class="feature" style="--c:${colors[i]}"><div class="ico"><i class="fa-solid fa-${x[0]}"></i></div><h3>${x[1]}</h3><p>${x[2]}</p></article>`).join('');
