@@ -102,11 +102,10 @@ border:8px solid white;
 border-radius:4px;
 }
 
-/* Hero image: show complete image */
+/* Hero image: restored original full-fill setting */
 .hero .photo img {
-object-fit:contain !important;
-object-position:center top;
-background:#f2f7f7;
+object-fit:cover;
+object-position:center center;
 }
 
 .dots {
@@ -154,12 +153,12 @@ border-radius:45% 12% 35% 12%;
 background:#f2f7f7;
 }
 
-/* Director photo: prevent head and body cropping */
+/* Director photo: restored original full-fill setting */
 .about .photo img {
 width:100%;
 height:100%;
-object-fit:contain !important;
-object-position:center top;
+object-fit:cover;
+object-position:center center;
 }
 
 .about .visual:before {
@@ -202,7 +201,7 @@ margin-bottom:15px;
 background:#f2f7f7;
 }
 
-/* Teacher photos: complete portrait without cropping */
+/* Teacher photos */
 .teacher .photo img {
 width:100%;
 height:100%;
