@@ -6,121 +6,47 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ishan Home Tuition | Home Tutors in Patna</title>
 <meta name="description" content="Home tuition in Patna and one-on-one online classes across India. Nursery to Class 12. Two days free demo.">
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <style>
-:root{
+:root {
 --purple:#7055e8;
 --teal:#16b8b8;
 --pink:#ef5879;
 --yellow:#f6cb45;
 --orange:#f5a23c;
 --ink:#202525;
---muted:#687373
+--muted:#687373;
 }
 
-*{box-sizing:border-box}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:65px}
+body {margin:0;font:14px/1.8 Poppins,Arial,sans-serif;color:var(--ink)}
+a {color:inherit;text-decoration:none}
+h1,h2,h3,p {margin:0 0 16px}
+h1 {font-size:clamp(38px,5vw,65px);line-height:1.12;letter-spacing:-2px}
+h2 {font-size:clamp(26px,3vw,39px);line-height:1.25;letter-spacing:-1px}
+h3 {font-size:17px;line-height:1.4}
+p {color:var(--muted)}
+.wrap {width:min(1120px,90%);margin:auto}
 
-html{
-scroll-behavior:smooth;
-scroll-padding-top:65px
-}
+.top {background:var(--teal);color:white;font-size:11px;padding:6px 0}
+.spread {display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brandrow {padding:18px 0}
+.brand {display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;line-height:1.2}
+.brand small {display:block;font-size:9px;color:var(--teal);letter-spacing:1px}
+.brand img {width:65px;height:55px;object-fit:contain}
+.info {display:flex;gap:32px;font-size:12px}
+.info i {color:var(--teal);margin-right:8px}
 
-body{
-margin:0;
-font:14px/1.8 Poppins,Arial,sans-serif;
-color:var(--ink)
-}
+.nav {position:sticky;top:0;z-index:20;background:white}
+.navinner {background:var(--purple);color:white;display:flex;align-items:center;gap:25px;padding-left:22px;min-height:55px}
+.navinner a {font-size:12px;font-weight:600}
+.navinner .demo {margin-left:auto;background:var(--teal);padding:17px 25px}
+.toggle {display:none}
 
-a{color:inherit;text-decoration:none}
-
-h1,h2,h3,p{margin:0 0 16px}
-
-h1{
-font-size:clamp(38px,5vw,65px);
-line-height:1.12;
-letter-spacing:-2px
-}
-
-h2{
-font-size:clamp(26px,3vw,39px);
-line-height:1.25;
-letter-spacing:-1px
-}
-
-h3{font-size:17px;line-height:1.4}
-
-p{color:var(--muted)}
-
-.wrap{width:min(1120px,90%);margin:auto}
-
-.top{
-background:var(--teal);
-color:white;
-font-size:11px;
-padding:6px 0
-}
-
-.spread{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px
-}
-
-.brandrow{padding:18px 0}
-
-.brand{
-display:flex;
-align-items:center;
-gap:10px;
-font-size:23px;
-font-weight:800;
-line-height:1.2
-}
-
-.brand small{
-display:block;
-font-size:9px;
-color:var(--teal);
-letter-spacing:1px
-}
-
-.brand img{
-width:65px;
-height:55px;
-object-fit:contain
-}
-
-.info{display:flex;gap:32px;font-size:12px}
-
-.info i{color:var(--teal);margin-right:8px}
-
-.nav{position:sticky;top:0;z-index:20;background:white}
-
-.navinner{
-background:var(--purple);
-color:white;
-display:flex;
-align-items:center;
-gap:25px;
-padding-left:22px;
-min-height:55px
-}
-
-.navinner a{font-size:12px;font-weight:600}
-
-.navinner .demo{
-margin-left:auto;
-background:var(--teal);
-padding:17px 25px
-}
-
-.toggle{display:none}
-
-.btn{
+.btn {
 display:inline-flex;
 align-items:center;
 justify-content:center;
@@ -131,42 +57,17 @@ border:0;
 border-radius:4px;
 padding:13px 25px;
 font:600 12px Poppins;
-cursor:pointer
+cursor:pointer;
 }
+.btn:hover {filter:brightness(.94)}
 
-.btn:hover{filter:brightness(.94)}
+.hero {background:#f3f8f8;padding:85px 0 100px;overflow:hidden}
+.split {display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.tag {font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600;color:var(--teal);margin-bottom:14px}
+.hero p {max-width:440px}
 
-.hero{
-background:#f3f8f8;
-padding:85px 0 100px;
-overflow:hidden
-}
-
-.split{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:70px;
-align-items:center
-}
-
-.tag{
-font-size:11px;
-text-transform:uppercase;
-letter-spacing:2px;
-font-weight:600;
-color:var(--teal);
-margin-bottom:14px
-}
-
-.hero p{max-width:440px}
-
-.visual{
-position:relative;
-isolation:isolate;
-padding:25px
-}
-
-.visual:before{
+.visual {position:relative;isolation:isolate;padding:25px}
+.visual:before {
 content:'';
 position:absolute;
 z-index:-1;
@@ -176,10 +77,9 @@ background:var(--purple);
 transform:rotate(-13deg);
 top:7%;
 left:8%;
-border-radius:35% 8% 25% 10%
+border-radius:35% 8% 25% 10%;
 }
-
-.visual:after{
+.visual:after {
 content:'';
 position:absolute;
 z-index:-1;
@@ -189,31 +89,27 @@ background:var(--yellow);
 right:0;
 bottom:0;
 transform:rotate(18deg);
-border-radius:20px
+border-radius:20px;
 }
 
-.photo{
-background:#e6eeee;
-overflow:hidden;
-position:relative
-}
+.photo {background:#e6eeee;overflow:hidden;position:relative}
+.photo img {width:100%;height:100%;object-fit:cover;display:block}
+img:not([src]) {visibility:hidden}
 
-.photo img{
-width:100%;
-height:100%;
-object-fit:cover;
-display:block
-}
-
-img:not([src]){visibility:hidden}
-
-.hero .photo{
+.hero .photo {
 height:430px;
 border:8px solid white;
-border-radius:4px
+border-radius:4px;
 }
 
-.dots{
+/* Hero image: show complete image */
+.hero .photo img {
+object-fit:contain !important;
+object-position:center top;
+background:#f2f7f7;
+}
+
+.dots {
 position:absolute;
 width:95px;
 height:90px;
@@ -221,10 +117,9 @@ left:-15px;
 top:-15px;
 background-image:radial-gradient(#16b8b8 1.5px,transparent 1.5px);
 background-size:9px 9px;
-z-index:-1
+z-index:-1;
 }
-
-.float{
+.float {
 position:absolute;
 bottom:8px;
 left:0;
@@ -233,31 +128,14 @@ box-shadow:0 8px 35px #0001;
 padding:14px 22px;
 border-radius:5px;
 font-weight:700;
-color:var(--teal)
+color:var(--teal);
 }
 
-section{padding:85px 0}
-
-.center{
-text-align:center;
-max-width:650px;
-margin:0 auto 40px
-}
-
-.four{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:22px
-}
-
-.feature{
-text-align:center;
-padding:24px 12px;
-box-shadow:0 7px 30px #172e3210;
-border-radius:5px
-}
-
-.ico{
+section {padding:85px 0}
+.center {text-align:center;max-width:650px;margin:0 auto 40px}
+.four {display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.feature {text-align:center;padding:24px 12px;box-shadow:0 7px 30px #172e3210;border-radius:5px}
+.ico {
 display:grid;
 place-items:center;
 width:55px;
@@ -266,271 +144,136 @@ margin:0 auto 16px;
 border-radius:7px;
 background:var(--c);
 color:white;
-font-size:23px
+font-size:23px;
 }
+.feature p {font-size:12px;margin:0}
 
-.feature p{font-size:12px;margin:0}
-
-.about .photo{
+.about .photo {
 height:420px;
-border-radius:45% 12% 35% 12%
+border-radius:45% 12% 35% 12%;
+background:#f2f7f7;
 }
 
-.about .visual:before{
+/* Director photo: prevent head and body cropping */
+.about .photo img {
+width:100%;
+height:100%;
+object-fit:contain !important;
+object-position:center top;
+}
+
+.about .visual:before {
 background:var(--teal);
 border-radius:50%;
-transform:rotate(0)
+transform:rotate(0);
 }
 
-.checks{list-style:none;padding:0}
+.checks {list-style:none;padding:0}
+.checks li {margin:10px 0}
+.checks i {color:var(--teal);margin-right:10px}
+.stats {margin-top:55px;text-align:center}
+.stats strong {font-size:27px;display:block;color:var(--c)}
+.stats span {font-size:12px;color:var(--muted)}
 
-.checks li{margin:10px 0}
-
-.checks i{color:var(--teal);margin-right:10px}
-
-.stats{margin-top:55px;text-align:center}
-
-.stats strong{
-font-size:27px;
-display:block;
-color:var(--c)
-}
-
-.stats span{font-size:12px;color:var(--muted)}
-
-.soft{background:#f2f7f7}
-
-.three{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px
-}
-
-.course{
-background:white;
-box-shadow:0 5px 20px #00000009;
-border-radius:5px;
-overflow:hidden
-}
-
-.course .photo{
-height:190px;
-background:var(--c)
-}
-
-.course .photo i{
+.soft {background:#f2f7f7}
+.three {display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.course {background:white;box-shadow:0 5px 20px #00000009;border-radius:5px;overflow:hidden}
+.course .photo {height:190px;background:var(--c)}
+.course .photo i {
 position:absolute;
 inset:0;
 display:grid;
 place-items:center;
 font-size:55px;
-color:white
+color:white;
 }
+.course .photo:has(img[src]) i {display:none}
+.course .photo img {position:relative}
+.coursebody {padding:22px}
+.coursebody small {color:var(--purple);font-weight:600}
+.coursebody p {font-size:12px}
+.link {color:var(--teal);font-weight:600;font-size:12px}
 
-.course .photo:has(img[src]) i{display:none}
-
-.course .photo img{position:relative}
-
-.coursebody{padding:22px}
-
-.coursebody small{
-color:var(--purple);
-font-weight:600
-}
-
-.coursebody p{font-size:12px}
-
-.link{
-color:var(--teal);
-font-weight:600;
-font-size:12px
-}
-
-.teacher{text-align:center}
-
-.teacher .photo{
-height:310px;
-border-radius:6px;
+.teacher {text-align:center}
+.teacher .photo {
+height:340px;
+border-radius:8px;
 margin-bottom:15px;
-background:#f3f8f8
+background:#f2f7f7;
 }
 
-.teacher h3{margin-bottom:3px}
-
-.faq .photo{
-height:390px;
-border-radius:40% 10% 35% 10%
+/* Teacher photos: complete portrait without cropping */
+.teacher .photo img {
+width:100%;
+height:100%;
+object-fit:contain !important;
+object-position:center top;
 }
 
-.faq .visual:before{background:var(--purple)}
+.teacher h3 {margin-bottom:3px}
 
-details{
-background:white;
-margin:9px 0;
-padding:13px 17px;
-border-radius:4px
-}
+.faq .photo {height:390px;border-radius:40% 10% 35% 10%}
+.faq .visual:before {background:var(--purple)}
 
-summary{
-cursor:pointer;
-font-weight:600;
-font-size:13px
-}
+details {background:white;margin:9px 0;padding:13px 17px;border-radius:4px}
+summary {cursor:pointer;font-weight:600;font-size:13px}
+details p {margin:10px 0 0;font-size:12px}
 
-details p{margin:10px 0 0;font-size:12px}
-
-/* Redesigned banner */
-.banner{
+/* Banner: solid purple background, no poster image */
+.banner {
 position:relative;
-background:linear-gradient(115deg,#7055e8 0%,#5540c5 55%,#392b96 100%);
+background:var(--purple) !important;
 color:white;
 overflow:hidden;
-padding:85px 0;
-isolation:isolate
+padding:75px 0;
 }
+.banner .bg {display:none !important}
+.banner .wrap {position:relative}
+.banner h2 {max-width:540px;color:white}
+.banner p {color:white}
+.banner .tag {color:var(--yellow) !important}
 
-.banner:before{
-content:'';
-position:absolute;
-width:420px;
-height:420px;
-border-radius:50%;
-background:var(--teal);
-opacity:.18;
-right:-90px;
-top:-180px;
-z-index:-1
-}
-
-.banner:after{
-content:'';
-position:absolute;
-width:300px;
-height:300px;
-border-radius:50%;
-background:var(--pink);
-opacity:.17;
-right:20%;
-bottom:-210px;
-z-index:-1
-}
-
-.banner .wrap{
-position:relative;
-z-index:2
-}
-
-.banner h2{
-max-width:540px;
-font-size:clamp(30px,4vw,46px)
-}
-
-.banner p{color:white}
-
-.banner .tag{color:var(--yellow)!important}
-
-.banner .btn{
-background:var(--yellow);
-color:#29244b;
-margin-top:8px
-}
-
-.banner-art{
-position:absolute;
-right:8%;
-top:50%;
-transform:translateY(-50%);
-display:flex;
-gap:22px;
-align-items:center;
-color:white;
-opacity:.18;
-font-size:75px;
-pointer-events:none;
-z-index:0
-}
-
-.formbox{
+.formbox {
 background:white;
 padding:30px;
 box-shadow:0 10px 45px #0001;
-border-top:5px solid var(--purple)
+border-top:5px solid var(--purple);
 }
-
-input,select,textarea{
+input,select,textarea {
 width:100%;
 padding:12px;
 border:1px solid #e4e9e9;
 background:#f9fbfb;
 font:inherit;
 margin-bottom:12px;
-border-radius:3px
+border-radius:3px;
 }
+label {font-size:11px;font-weight:600}
+.formbox .btn {background:var(--teal);width:100%}
 
-label{font-size:11px;font-weight:600}
-
-.formbox .btn{
-background:var(--teal);
-width:100%
-}
-
-.areas{display:flex;flex-wrap:wrap;gap:10px}
-
-.areas span{
+.areas {display:flex;flex-wrap:wrap;gap:10px}
+.areas span {
 padding:8px 15px;
 background:white;
 border:1px solid #e2e9e9;
 border-radius:4px;
-font-size:12px
+font-size:12px;
 }
 
-.gallery{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:12px
-}
+.gallery {display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery .photo {height:180px}
+.gallery .photo:first-child {grid-column:span 2;grid-row:span 2;height:372px}
 
-.gallery .photo{height:180px}
+footer {background:#252c35;color:white;padding:65px 0 0}
+footer .four {grid-template-columns:1.4fr .8fr 1fr 1.2fr;gap:35px}
+footer p,footer a,footer li {color:#c4cbd0;font-size:12px}
+footer ul {list-style:none;padding:0}
+footer li {margin:9px 0}
+footer h3 {font-size:16px}
+footer i {color:var(--teal);margin-right:8px}
+.bottom {border-top:1px solid #ffffff20;margin-top:35px;padding:18px 0;font-size:11px;color:#c4cbd0}
 
-.gallery .photo:first-child{
-grid-column:span 2;
-grid-row:span 2;
-height:372px
-}
-
-footer{
-background:#252c35;
-color:white;
-padding:65px 0 0
-}
-
-footer .four{
-grid-template-columns:1.4fr .8fr 1fr 1.2fr;
-gap:35px
-}
-
-footer p,footer a,footer li{
-color:#c4cbd0;
-font-size:12px
-}
-
-footer ul{list-style:none;padding:0}
-
-footer li{margin:9px 0}
-
-footer h3{font-size:16px}
-
-footer i{color:var(--teal);margin-right:8px}
-
-.bottom{
-border-top:1px solid #ffffff20;
-margin-top:35px;
-padding:18px 0;
-font-size:11px;
-color:#c4cbd0
-}
-
-.wa{
+.wa {
 position:fixed;
 bottom:20px;
 right:20px;
@@ -542,109 +285,41 @@ display:grid;
 place-items:center;
 border-radius:50%;
 font-size:29px;
-z-index:30
+z-index:30;
 }
 
-a:focus-visible,button:focus-visible,summary:focus-visible{
+a:focus-visible,button:focus-visible,summary:focus-visible {
 outline:3px solid var(--orange);
-outline-offset:3px
+outline-offset:3px;
 }
 
-/* FIX: Full director and teacher photos */
-.about .photo img,
-.teacher .photo img{
-width:100%;
-height:100%;
-object-fit:contain!important;
-object-position:center center!important;
-background:#f3f8f8;
-display:block
+@media(max-width:800px) {
+.info {display:none}
+.split {grid-template-columns:1fr;gap:35px}
+.four,.three {grid-template-columns:repeat(2,1fr)}
+.hero {padding:50px 0}
+.hero .photo {height:350px}
+section {padding:55px 0}
+.navinner {flex-wrap:wrap;gap:0;padding:0 15px}
+.toggle {display:block;background:none;color:white;border:0;font-size:24px;padding:10px}
+.navinner>a:not(.demo) {display:none;width:100%;padding:12px}
+.navinner.open>a {display:block}
+.navinner .demo {order:-1;margin:0 auto 0 0}
+.gallery {grid-template-columns:repeat(2,1fr)}
+footer .four {grid-template-columns:repeat(2,1fr)}
 }
 
-@media(max-width:800px){
-.info{display:none}
-
-.split{
-grid-template-columns:1fr;
-gap:35px
-}
-
-.four,.three{grid-template-columns:repeat(2,1fr)}
-
-.hero{padding:50px 0}
-
-.hero .photo{height:350px}
-
-section{padding:55px 0}
-
-.navinner{
-flex-wrap:wrap;
-gap:0;
-padding:0 15px
-}
-
-.toggle{
-display:block;
-background:none;
-color:white;
-border:0;
-font-size:24px;
-padding:10px
-}
-
-.navinner>a:not(.demo){
-display:none;
-width:100%;
-padding:12px
-}
-
-.navinner.open>a{display:block}
-
-.navinner .demo{
-order:-1;
-margin:0 auto 0 0
-}
-
-.gallery{grid-template-columns:repeat(2,1fr)}
-
-footer .four{grid-template-columns:repeat(2,1fr)}
-
-.banner-art{
-right:5%;
-font-size:42px;
-gap:12px
-}
-}
-
-@media(max-width:480px){
-.top .spread{font-size:9px;gap:5px}
-
-.three{grid-template-columns:1fr}
-
-.visual{padding:15px}
-
-.about .photo,.faq .photo{height:320px}
-
-.gallery .photo{height:130px}
-
-.gallery .photo:first-child{height:260px}
-
-.brand{font-size:19px}
-
-.feature{padding:15px 8px}
-
-.stats strong{font-size:22px}
-
-.teacher .photo{height:300px}
-
-.banner{padding:65px 0}
-
-.banner-art{
-font-size:30px;
-gap:10px;
-right:4%;
-opacity:.12
-}
+@media(max-width:480px) {
+.top .spread {font-size:9px;gap:5px}
+.three {grid-template-columns:1fr}
+.visual {padding:15px}
+.about .photo,.faq .photo {height:320px}
+.teacher .photo {height:320px}
+.gallery .photo {height:130px}
+.gallery .photo:first-child {height:260px}
+.brand {font-size:19px}
+.feature {padding:15px 8px}
+.stats strong {font-size:22px}
 }
 </style>
 </head>
@@ -692,6 +367,7 @@ opacity:.12
 <p>Experienced home tutors in Patna and personalised one-on-one online classes across India. From Nursery to Class 12 and beyond.</p>
 <a class="btn whatsapp" href="#contact">Book Free Demo →</a>
 </div>
+
 <div class="visual">
 <div class="dots"></div>
 <div class="photo">
@@ -722,6 +398,7 @@ opacity:.12
 </div>
 <div class="float">Aman Kumar · Director</div>
 </div>
+
 <div>
 <div class="tag">About our institute</div>
 <h2>Igniting minds, fostering growth.</h2>
@@ -767,11 +444,13 @@ opacity:.12
 <h3>Aman Kumar</h3>
 <p>Director</p>
 </article>
+
 <article class="teacher">
 <div class="photo"><img data-img="kailash" alt="Kailash Kumar"></div>
 <h3>Kailash Kumar</h3>
 <p>Teacher</p>
 </article>
+
 <article class="teacher">
 <div class="photo"><img data-img="isha" alt="Isha Kumari"></div>
 <h3>Isha Kumari</h3>
@@ -788,25 +467,31 @@ opacity:.12
 <img data-img="faq" alt="Student learning">
 </div>
 </div>
+
 <div>
 <div class="tag">Need help?</div>
 <h2>Frequently asked questions</h2>
+
 <details open>
 <summary>Do you offer free demo classes?</summary>
 <p>Yes, two days of free demo classes are available.</p>
 </details>
+
 <details>
 <summary>Which boards do you cover?</summary>
 <p>CBSE, ICSE, BSEB and other state boards.</p>
 </details>
+
 <details>
 <summary>Are female tutors available?</summary>
 <p>Yes, experienced male and female tutors are available.</p>
 </details>
+
 <details>
 <summary>Can I attend online classes?</summary>
 <p>Yes, one-on-one live classes are available across India.</p>
 </details>
+
 <details>
 <summary>Are alternate-day classes available?</summary>
 <p>Yes, regular and alternate-day options are available.</p>
@@ -815,13 +500,8 @@ opacity:.12
 </div>
 </section>
 
-<!-- New CSS-designed banner: no poster image required -->
+<!-- Banner without poster image -->
 <section class="banner">
-<div class="banner-art" aria-hidden="true">
-<i class="fa-solid fa-book-open"></i>
-<i class="fa-solid fa-graduation-cap"></i>
-<i class="fa-solid fa-lightbulb"></i>
-</div>
 <div class="wrap">
 <div class="tag">Start your learning journey</div>
 <h2>Give your child the confidence to succeed.</h2>
@@ -838,9 +518,11 @@ opacity:.12
 <p>Share your requirements and connect with our team directly on WhatsApp.</p>
 <p>
 <i class="fa-solid fa-phone"></i>
-<a href="tel:+917870641775">+91 7870641775</a><br>
+<a href="tel:+917870641775">+91 7870641775</a>
+<br>
 <a href="tel:+918252236565">+91 8252236565</a>
 </p>
+
 <div class="four stats" style="margin-top:20px">
 <div style="--c:var(--pink)"><strong>2</strong>Free days</div>
 <div style="--c:var(--teal)"><strong>1:1</strong>Classes</div>
@@ -851,21 +533,28 @@ opacity:.12
 
 <form class="formbox" id="form">
 <h3>Get free demo classes</h3>
+
 <label for="name">Name</label>
 <input id="name" name="Name" required placeholder="Parent / student name">
+
 <label for="phone">Mobile number</label>
 <input id="phone" name="Mobile" type="tel" required>
+
 <label for="class">Class</label>
 <input id="class" name="Class" required>
+
 <label for="mode">Tuition mode</label>
 <select id="mode" name="Mode">
 <option>Home Tuition</option>
 <option>Online Tuition</option>
 </select>
+
 <label for="area">Location</label>
 <input id="area" name="Location" required>
+
 <label for="subject">Subjects / requirements</label>
 <textarea id="subject" name="Requirements"></textarea>
+
 <button class="btn">Send on WhatsApp</button>
 </form>
 </div>
@@ -907,6 +596,7 @@ opacity:.12
 <footer>
 <div class="wrap">
 <div class="four">
+
 <div>
 <img data-img="logo" alt="Logo" style="width:75px;max-height:70px;object-fit:contain">
 <h3>Ishan Home Tuition</h3>
@@ -946,6 +636,7 @@ opacity:.12
 <p><i class="fa-solid fa-phone"></i><a href="tel:+918252236565">+91 8252236565</a></p>
 <a class="whatsapp" href="#contact"><i class="fa-brands fa-whatsapp"></i>Chat on WhatsApp</a>
 </div>
+
 </div>
 
 <div class="bottom">
@@ -959,7 +650,8 @@ opacity:.12
 </a>
 
 <script>
-// All uploaded GitHub image paths
+
+// IMAGE PATHS
 const IMAGES = {
 logo: "assets/images/Logo.jpeg",
 
@@ -987,23 +679,24 @@ student4: "assets/images/student4.jpeg",
 student5: "assets/images/student5.jpeg"
 };
 
-const colors=['#16b8b8','#ef5879','#7055e8','#f5a23c'];
+const colors = ['#16b8b8','#ef5879','#7055e8','#f5a23c'];
 
-const features=[
+const features = [
 ['house','Home Tuition','Personalised classes at home'],
 ['laptop','Online Tuition','One-on-one live classes'],
 ['book-open','School Programmes','Nursery to Class 12'],
 ['graduation-cap','Competitive Exams','JEE, NEET and more']
 ];
 
-document.querySelector('#features').innerHTML=features.map((x,i)=>
+document.querySelector('#features').innerHTML = features.map((x,i) =>
 `<article class="feature" style="--c:${colors[i]}">
 <div class="ico"><i class="fa-solid fa-${x[0]}"></i></div>
 <h3>${x[1]}</h3>
 <p>${x[2]}</p>
-</article>`).join('');
+</article>`
+).join('');
 
-const courses=[
+const courses = [
 ['Nursery – Class 5','Strong foundations in all subjects.','shapes'],
 ['Class 6 – 8','Concept clarity and academic support.','book'],
 ['Class 9 – 10','Focused board examination preparation.','pen'],
@@ -1012,7 +705,7 @@ const courses=[
 ['Olympiad & Other Exams','NTSE-style and general competitive exam guidance.','trophy']
 ];
 
-document.querySelector('#programs').innerHTML=courses.map((x,i)=>
+document.querySelector('#programs').innerHTML = courses.map((x,i) =>
 `<article class="course" style="--c:${colors[(i+2)%4]}">
 <div class="photo">
 <i class="fa-solid fa-${x[2]}"></i>
@@ -1024,89 +717,90 @@ document.querySelector('#programs').innerHTML=courses.map((x,i)=>
 <p>${x[1]}</p>
 <a class="link" href="#contact">Enquire now →</a>
 </div>
-</article>`).join('');
+</article>`
+).join('');
 
-document.querySelector('#modes').innerHTML=[
+document.querySelector('#modes').innerHTML = [
 ['Home Tuition','Face-to-face learning across Patna.'],
 ['Online Tuition','One-on-one live classes across India.'],
 ['Flexible Classes','Regular and alternate-day schedules.']
-].map((x,i)=>
+].map((x,i) =>
 `<article class="course" style="border-top:4px solid ${colors[i]}">
 <div class="coursebody">
 <h3>${x[0]}</h3>
 <p>${x[1]}</p>
 <a class="btn whatsapp" href="#contact">Enquire Now</a>
 </div>
-</article>`).join('');
+</article>`
+).join('');
 
-document.querySelector('#areas').innerHTML=[
+document.querySelector('#areas').innerHTML = [
 'Anisabad','Beur','Phulwari Sharif','Khagaul',
 'Rajendra Nagar','Gardanibagh','Kankarbagh',
 'Boring Road','Bailey Road','All Patna'
-].map(x=>`<span>${x}</span>`).join('');
+].map(x => `<span>${x}</span>`).join('');
 
-// Gallery: real learning photos only, no old poster
-document.querySelector('#photos').innerHTML=[
-'teacherStudents',
-'student1',
-'student2',
-'student3',
-'student4',
-'student5'
-].map(x=>
+document.querySelector('#photos').innerHTML = [
+'teacherStudents','student1','student2','student3',
+'student4','student5'
+].map(x =>
 `<div class="photo">
 <img data-img="${x}" alt="Ishan Home Tuition gallery" loading="lazy">
-</div>`).join('');
+</div>`
+).join('');
 
-// Load images
-document.querySelectorAll('[data-img]').forEach(img=>{
-const url=IMAGES[img.dataset.img];
-if(url){
-img.src=url;
-img.onerror=()=>img.removeAttribute('src');
+// LOAD IMAGES
+document.querySelectorAll('[data-img]').forEach(img => {
+const url = IMAGES[img.dataset.img];
+
+if (url) {
+img.src = url;
+img.onerror = () => img.removeAttribute('src');
 }
 });
 
-// WhatsApp links
-const wa='https://wa.me/917870641775?text=';
+// WHATSAPP
+const wa = 'https://wa.me/917870641775?text=';
 
-document.querySelectorAll('.whatsapp').forEach(a=>{
-a.href=wa+encodeURIComponent(
+document.querySelectorAll('.whatsapp').forEach(a => {
+a.href = wa + encodeURIComponent(
 'Hello Ishan Home Tuition, I would like to book a free demo class.'
 );
-a.target='_blank';
-a.rel='noopener';
+a.target = '_blank';
+a.rel = 'noopener';
 });
 
-// Enquiry form
-document.querySelector('#form').addEventListener('submit',e=>{
+// ENQUIRY FORM
+document.querySelector('#form').addEventListener('submit',e => {
 e.preventDefault();
-location.href=wa+encodeURIComponent(
-'Hello Ishan Home Tuition, I would like to book a free demo.\n'+
-Array.from(new FormData(e.target),([k,v])=>k+': '+v).join('\n')
+
+location.href = wa + encodeURIComponent(
+'Hello Ishan Home Tuition, I would like to book a free demo.\n' +
+Array.from(new FormData(e.target),([k,v]) => k+': '+v).join('\n')
 );
 });
 
-// Mobile navigation
-const nav=document.querySelector('#nav');
-const toggle=nav.querySelector('button');
+// MOBILE NAVIGATION
+const nav = document.querySelector('#nav');
+const toggle = nav.querySelector('button');
 
-toggle.onclick=()=>{
+toggle.onclick = () => {
 toggle.setAttribute(
 'aria-expanded',
 nav.classList.toggle('open')
 );
 };
 
-nav.querySelectorAll('a').forEach(a=>{
-a.addEventListener('click',()=>{
+nav.querySelectorAll('a').forEach(a => {
+a.addEventListener('click',() => {
 nav.classList.remove('open');
 toggle.setAttribute('aria-expanded','false');
 });
 });
 
-document.querySelector('#year').textContent=new Date().getFullYear();
-</script>
+// CURRENT YEAR
+document.querySelector('#year').textContent = new Date().getFullYear();
 
+</script>
 </body>
 </html>
