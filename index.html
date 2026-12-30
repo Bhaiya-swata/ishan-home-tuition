@@ -1,85 +1,1621 @@
-<!-- ... existing code ... -->
-        <!-- Logo Placeholder + Brand -->
-        <a href="#home" class="flex items-center gap-3 shrink-0 group">
-          <div class="img-slot img-slot-dark w-12 h-12 rounded-full border-2 border-warmAmber/70 shrink-0 overflow-hidden" title="Ishan Home Tuition Logo">
-            <img src="assets/images/logo.png" alt="Ishan Home Tuition Logo" class="w-full h-full object-cover" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishan Home Tuition | Best Home Tuition in Patna, Bihar</title>
+  <meta name="description" content="Ishan Home Tuition in Patna, Bihar (Nursery to Class 12th). Experienced male & female tutors for CBSE, ICSE, BSEB, JEE, NEET, Olympiad & NTSE. 2 Days Free Demo Classes." />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif) + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --emerald: #0F2F28;
+      --emerald-dark: #0A211C;
+      --emerald-soft: #184239;
+      --terracotta: #E05A2B;
+      --terracotta-dark: #C2461D;
+      --amber: #D99B26;
+      --cream: #FAF7F2;
+      --cream-card: #FFFDF9;
+      --white: #FFFFFF;
+      --text: #1E2926;
+      --muted: #5C6B66;
+      --border: #E8E1D5;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(15, 47, 40, 0.08);
+      --shadow-hover: 0 18px 38px rgba(15, 47, 40, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Pill Labels */
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 155, 38, 0.16);
+      color: #9A6B12;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 44px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(28px, 4vw, 40px);
+      color: var(--emerald);
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    /* ================= NAVBAR ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: var(--emerald-dark);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--amber);
+      background: var(--white);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 19px;
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      color: #F3D18A;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--amber);
+    }
+
+    .nav-cta {
+      background: var(--terracotta);
+      color: var(--white) !important;
+      padding: 10px 18px;
+      border-radius: 999px;
+      transition: transform 0.2s ease, background 0.2s ease !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-2px);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid rgba(255,255,255,0.25);
+      color: var(--white);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* ================= SLIDESHOW BANNER ================= */
+    .slider-section {
+      position: relative;
+      width: 100%;
+      height: clamp(260px, 46vw, 500px);
+      overflow: hidden;
+      background: var(--emerald-dark);
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.7s ease;
+    }
+
+    .slide.active {
+      opacity: 1;
+      z-index: 1;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .slide-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(10,33,28,0.82) 0%, rgba(10,33,28,0.35) 55%, rgba(10,33,28,0.18) 100%);
+      display: flex;
+      align-items: center;
+    }
+
+    .slide-caption {
+      max-width: 580px;
+      color: var(--white);
+      padding: 16px 0;
+    }
+
+    .slide-caption .badge {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--emerald-dark);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .slide-caption h2 {
+      font-size: clamp(26px, 4.2vw, 48px);
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+
+    .slide-caption p {
+      font-size: clamp(14px, 1.8vw, 17px);
+      color: rgba(255,255,255,0.9);
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.35);
+      background: rgba(10,33,28,0.55);
+      color: var(--white);
+      font-size: 20px;
+      cursor: pointer;
+      transition: background 0.25s ease;
+    }
+
+    .slider-btn:hover {
+      background: var(--terracotta);
+    }
+
+    .slider-btn.prev { left: 16px; }
+    .slider-btn.next { right: 16px; }
+
+    .slider-dots {
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.45);
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .dot.active {
+      width: 26px;
+      border-radius: 999px;
+      background: var(--amber);
+    }
+
+    /* ================= HERO + BOOK DEMO ================= */
+    .hero-demo {
+      background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 60%, #16443A 100%);
+      color: var(--white);
+      padding: 20px 0 92px;
+      position: relative;
+      clip-path: polygon(0 0, 100% 0, 100% 93%, 0 100%);
+    }
+
+    .ticker {
+      text-align: center;
+      font-size: 13px;
+      color: #F4D898;
+      padding: 8px 12px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 36px;
+      font-weight: 500;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 155, 38, 0.2);
+      border: 1px solid rgba(217, 155, 38, 0.45);
+      color: #F7DA96;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero-left h1 {
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+
+    .hero-left h1 span {
+      color: #F7C76A;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: rgba(255,255,255,0.92);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .hero-meta {
+      color: rgba(255,255,255,0.78);
+      font-size: 14.5px;
+      margin-bottom: 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-primary {
+      background: var(--terracotta);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(224, 90, 43, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.45);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--amber);
+      color: var(--amber);
+      transform: translateY(-2px);
+    }
+
+    /* Glassmorphic Demo Form */
+    .demo-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.25);
+    }
+
+    .demo-card h3 {
+      font-size: 24px;
+      margin-bottom: 4px;
+    }
+
+    .demo-card .loc {
+      font-size: 12.5px;
+      color: #F4D898;
+      margin-bottom: 18px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(10, 33, 28, 0.65);
+      color: var(--white);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-control::placeholder {
+      color: rgba(255,255,255,0.62);
+    }
+
+    .form-control:focus {
+      border-color: var(--amber);
+    }
+
+    .demo-submit {
+      width: 100%;
+      margin-top: 14px;
+      padding: 13px;
+      border-radius: 10px;
+      background: var(--terracotta);
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .demo-submit:hover {
+      background: var(--terracotta-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ================= 3 FLOATING HIGHLIGHTS ================= */
+    .highlights {
+      margin-top: -54px;
+      position: relative;
+      z-index: 5;
+      padding-bottom: 60px;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .h-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: all 0.28s ease;
+    }
+
+    .h-icon {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 14px;
+      background: rgba(224, 90, 43, 0.12);
+      color: var(--terracotta);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      transition: all 0.28s ease;
+    }
+
+    .h-card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--emerald);
+      margin-bottom: 4px;
+      transition: color 0.25s ease;
+    }
+
+    .h-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .h-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--amber);
+      background: #FFFDF5;
+      box-shadow: var(--shadow-hover);
+    }
+
+    .h-card:hover .h-icon {
+      background: linear-gradient(135deg, var(--terracotta), var(--amber));
+      color: var(--white);
+    }
+
+    .h-card:hover h3 {
+      color: var(--terracotta-dark);
+    }
+
+    /* ================= GENERAL SECTIONS ================= */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-white {
+      background: var(--white);
+    }
+
+    /* ================= COURSES (course1.jpg - course6.jpg) ================= */
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .course-card {
+      background: var(--cream-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: all 0.28s ease;
+      box-shadow: 0 6px 18px rgba(15,47,40,0.04);
+    }
+
+    .course-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--amber);
+      background: #FFFDF5;
+      box-shadow: var(--shadow-hover);
+    }
+
+    .course-img {
+      height: 195px;
+      overflow: hidden;
+      background: var(--emerald-soft);
+    }
+
+    .course-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .course-card:hover .course-img img {
+      transform: scale(1.06);
+    }
+
+    .course-body {
+      padding: 20px;
+    }
+
+    .course-body h3 {
+      font-size: 20px;
+      color: var(--emerald);
+      margin-bottom: 6px;
+      transition: color 0.25s ease;
+    }
+
+    .course-card:hover .course-body h3 {
+      color: var(--terracotta-dark);
+    }
+
+    .course-body p {
+      font-size: 13.8px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .course-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: rgba(15, 47, 40, 0.08);
+      padding: 4px 10px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+
+    /* ================= DIRECTOR NOTE ================= */
+    .director-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 38px;
+      align-items: center;
+    }
+
+    .director-card h2 {
+      font-size: clamp(26px, 3.2vw, 34px);
+      color: var(--emerald);
+      margin-bottom: 14px;
+    }
+
+    .director-card p {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    .director-sign {
+      margin-top: 18px;
+      font-weight: 800;
+      color: var(--terracotta);
+      font-size: 17px;
+    }
+
+    .director-sign span {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .director-img {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 4px solid var(--cream);
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 5;
+    }
+
+    .director-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* ================= REGISTER BANNER ================= */
+    .tutor-banner {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 46px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .tutor-banner h2 {
+      font-size: clamp(28px, 4vw, 40px);
+      color: var(--emerald);
+      margin-bottom: 10px;
+    }
+
+    .tutor-banner p {
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto 24px;
+    }
+
+    /* ================= FACULTY & POSTER ================= */
+    .faculty-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .f-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(15,47,40,0.05);
+      transition: all 0.28s ease;
+    }
+
+    .f-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--amber);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .f-img {
+      height: 300px;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .f-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .f-info {
+      padding: 18px;
+    }
+
+    .f-info h3 {
+      font-size: 20px;
+      color: var(--emerald);
+    }
+
+    .f-info p {
+      font-size: 13.5px;
+      color: var(--terracotta);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* ================= AREAS COVERED ================= */
+    .areas-box {
+      background: var(--emerald-dark);
+      color: var(--white);
+      border-radius: 22px;
+      padding: 40px;
+    }
+
+    .areas-box h3 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .areas-box p {
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 22px;
+    }
+
+    .area-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .area-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--white);
+      transition: all 0.2s ease;
+    }
+
+    .area-pill:hover {
+      background: var(--amber);
+      color: var(--emerald-dark);
+      border-color: var(--amber);
+    }
+
+    .area-pill.online {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+    }
+
+    /* ================= GALLERY (Students + Group) ================= */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .g-item {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--white);
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3;
+      background: var(--emerald-soft);
+    }
+
+    .g-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: transform 0.4s ease;
+    }
+
+    .g-item:hover img {
+      transform: scale(1.07);
+    }
+
+    /* ================= FAQ ================= */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 38px;
+      align-items: center;
+    }
+
+    .faq-img {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 4px solid var(--white);
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      padding: 16px 20px;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--emerald);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    .faq-item.open {
+      border-color: var(--amber);
+    }
+
+    /* ================= STATS BAR ================= */
+    .stats-bar {
+      background: var(--emerald);
+      color: var(--white);
+      padding: 46px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat h3 {
+      font-size: clamp(28px, 4vw, 40px);
+      color: var(--amber);
+    }
+
+    .stat p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--emerald-dark);
+      color: rgba(255,255,255,0.84);
+      padding: 64px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.8fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .footer-logo img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 2px solid var(--amber);
+      background: var(--white);
+    }
+
+    .footer-logo strong {
+      font-family: 'Fraunces', serif;
+      font-size: 20px;
+      color: var(--white);
+    }
+
+    .site-footer h4 {
+      color: var(--amber);
+      font-size: 16px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--amber);
+    }
+
+    .footer-contact p {
+      margin-bottom: 10px;
+      font-size: 14.5px;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 22px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* ================= FLOATING BUTTONS ================= */
+    .float-call {
+      position: fixed;
+      left: 16px;
+      bottom: 22px;
+      z-index: 990;
+      background: var(--terracotta);
+      color: var(--white);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13.5px;
+      box-shadow: 0 8px 22px rgba(224,90,43,0.45);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .float-wa {
+      position: fixed;
+      right: 16px;
+      bottom: 20px;
+      z-index: 990;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 24px rgba(37,211,102,0.45);
+      font-size: 26px;
+      transition: transform 0.2s ease;
+    }
+
+    .float-wa:hover {
+      transform: scale(1.08);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .director-card,
+      .faq-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .highlights-grid,
+      .courses-grid,
+      .faculty-grid,
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--emerald-dark);
+        flex-direction: column;
+        padding: 18px 24px;
+        gap: 14px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .highlights-grid,
+      .courses-grid,
+      .faculty-grid,
+      .gallery-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .director-card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <img src="assets/images/logo.png" alt="Ishan Home Tuition Logo" />
+        <div class="brand-text">
+          <strong>Ishan Home Tuition</strong>
+          <span>Igniting Minds, Fostering Growth</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#director">About</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book-demo" class="nav-cta">Book Demo</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ================= TOP PHOTO SLIDESHOW ================= -->
+  <section class="slider-section" id="home">
+    <div class="slide active">
+      <img src="assets/images/Teacher%20with%20Students.jpeg" alt="Ishan Home Tuition Teachers with Students" />
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="badge">Estd: 10 August 2026 • Patna, Bihar</span>
+            <h2>Qualified Home Tutors at Your Doorstep</h2>
+            <p>Nursery to Class 12th • CBSE, ICSE, BSEB & Competitive Exams</p>
           </div>
-          <div class="leading-tight hidden sm:block">
-<!-- ... existing code ... -->
-  <!-- =========================================================
-       2. FULL-WIDTH TOP PHOTO SLIDESHOW BANNER (3 Slides)
-  ========================================================== -->
-  <section id="home" class="relative w-full h-[300px] sm:h-[420px] lg:h-[490px] bg-emeraldDeep overflow-hidden">
-    <!-- Slide 1 -->
-    <div class="slide-item active absolute inset-0 img-slot img-slot-dark rounded-none border-0">
-      <img src="assets/images/Poster.jpeg" alt="Ishan Home Tuition Banner 1" class="w-full h-full object-cover" />
+        </div>
+      </div>
     </div>
 
-    <!-- Slide 2 -->
-    <div class="slide-item absolute inset-0 img-slot img-slot-dark rounded-none border-0" style="background-color: #0F2F28;">
-      <img src="assets/images/Teacher%20with%20Students.jpeg" alt="Experienced Male and Female Tutors Banner 2" class="w-full h-full object-cover object-top" />
+    <div class="slide">
+      <img src="assets/images/Poster.jpeg" alt="Ishan Home Tuition Official Poster" />
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="badge">2 Days Free Demo Class</span>
+            <h2>Personalised 1-on-1 Offline & Online Learning</h2>
+            <p>Experienced Male & Female Tutors • Regular & Alternate Class Options</p>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <!-- Slide 3 -->
-    <div class="slide-item absolute inset-0 img-slot img-slot-dark rounded-none border-0" style="background-color: #153E35;">
-      <img src="assets/images/course1.jpg" alt="Offline Patna & Online Pan India Classes Banner 3" class="w-full h-full object-cover" />
+    <div class="slide">
+      <img src="assets/images/student1.jpeg" alt="Ishan Home Tuition Students" />
+      <div class="slide-overlay">
+        <div class="container">
+          <div class="slide-caption">
+            <span class="badge">All Bihar & Pan India Online</span>
+            <h2>Special Focus on Maths, Science & English</h2>
+            <p>Strong foundation for Boards, JEE, NEET, Olympiad & NTSE</p>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <!-- Prev / Next Arrows -->
-<!-- ... existing code ... -->
-        <div class="lg:col-span-5">
-          <div class="bg-white p-3.5 rounded-[24px] shadow-sm border border-warmBorder">
-            <div class="img-slot aspect-[4/5] w-full rounded-[18px] p-0 border-0 overflow-hidden">
-              <img src="assets/images/Aman%20Kumar.jpeg" alt="Director Aman Kumar" class="w-full h-full object-cover object-top" />
+    <button class="slider-btn prev" onclick="changeSlide(-1)" aria-label="Previous slide">‹</button>
+    <button class="slider-btn next" onclick="changeSlide(1)" aria-label="Next slide">›</button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- ================= DARK HERO + BOOK DEMO FORM ================= -->
+  <section class="hero-demo" id="book-demo">
+    <div class="container">
+      <div class="ticker">
+        ★ Estd: 10 August 2026 &nbsp;•&nbsp; Offline in Patna & 1-on-1 Online Pan India &nbsp;•&nbsp; 2 Days Free Demo Classes
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-pill">🎓 Premier Home Tuition Service</div>
+          <h1>Ishan Home <span>Tuition</span></h1>
+          <p class="hero-sub">→ Bringing Education to Your Doorstep</p>
+          <p class="hero-meta">
+            Director: <strong>Aman Kumar</strong> &nbsp;|&nbsp; Opposite Surya Mandir, Anisabad, Patna<br />
+            Nursery to 12th • CBSE, ICSE, BSEB & Other State Boards
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20book%20a%202%20Days%20Free%20Demo%20Class." target="_blank" class="btn btn-primary">
+              Book 2 Days Free Demo →
+            </a>
+            <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20join%20as%20a%20Tutor." target="_blank" class="btn btn-outline">
+              Become a Tutor
+            </a>
+          </div>
+        </div>
+
+        <div class="demo-card">
+          <h3>Book Demo Class!</h3>
+          <p class="loc">📍 Service area: Patna, Bihar & Online Pan India</p>
+          <form id="demoForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <input type="text" id="leadName" class="form-control" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input type="text" id="leadClass" class="form-control" placeholder="Your Class (e.g. 10th)" required />
+              </div>
+              <div class="form-group">
+                <input type="text" id="leadSubject" class="form-control" placeholder="Subject / Board" required />
+              </div>
+              <div class="form-group">
+                <input type="tel" id="leadPhone" class="form-control" placeholder="Contact Number" required />
+              </div>
+              <div class="form-group full">
+                <input type="text" id="leadLocation" class="form-control" placeholder="Enter Area / City (or Online)" required />
+              </div>
             </div>
+            <button type="submit" class="demo-submit">Request Free Demo on WhatsApp →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3 FLOATING HIGHLIGHTS ================= -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="h-card">
+          <div class="h-icon">👨‍🏫</div>
+          <div>
+            <h3>Experienced Tutors</h3>
+            <p>Qualified Male & Female home tutors across Patna with strong subject command.</p>
+          </div>
+        </div>
+        <div class="h-card">
+          <div class="h-icon">📈</div>
+          <div>
+            <h3>2 Days Free Demo</h3>
+            <p>Try our teaching style at home or online before confirming your admission.</p>
+          </div>
+        </div>
+        <div class="h-card">
+          <div class="h-icon">🎯</div>
+          <div>
+            <h3>Personalized Learning</h3>
+            <p>Regular & alternate class schedules tailored to every student's pace.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
-<!-- ... existing code ... -->
-        <div class="lg:col-span-5">
-          <div class="img-slot aspect-[4/3] w-full rounded-[22px] p-0 border-0 overflow-hidden">
-            <img src="assets/images/faq.jpg" alt="About Ishan Home Tuition" class="w-full h-full object-cover" />
+
+  <!-- ================= COURSES GRID (course1.jpg - course6.jpg) ================= -->
+  <section class="section" id="courses">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill-tag">Top Categories</span>
+        <h2>Pick the right category & build your career</h2>
+        <p>Complete academic support for Nursery to Class 12th across CBSE, ICSE, BSEB, and competitive exams.</p>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course1.jpg" alt="Nursery to Class 8th All Subjects" />
+          </div>
+          <div class="course-body">
+            <h3>Nursery to Class 8th</h3>
+            <p>Strong foundation in Maths, Science, English, Hindi, Sanskrit, Computer & GK.</p>
+            <span class="course-tag">All Boards</span>
           </div>
         </div>
-      </div>
-<!-- ... existing code ... -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/Teacher%20with%20Students.jpeg" alt="Teacher with Students" class="w-full h-full object-cover object-top" />
+
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course2.jpg" alt="Class 9th & 10th Board Preparation" />
+          </div>
+          <div class="course-body">
+            <h3>Class 9th & 10th Boards</h3>
+            <p>Special focus on Maths, Science & English with regular tests and revision.</p>
+            <span class="course-tag">CBSE / ICSE / BSEB</span>
+          </div>
         </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/Kailash%20Kumar.jpeg" alt="Kailash Kumar" class="w-full h-full object-cover object-top" />
+
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course3.jpg" alt="Class 11th & 12th PCM PCB" />
+          </div>
+          <div class="course-body">
+            <h3>Class 11th & 12th</h3>
+            <p>Dedicated subject experts for Physics, Chemistry, Biology, Maths & Arts.</p>
+            <span class="course-tag">Boards + Foundation</span>
+          </div>
         </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/Isha%20Kumari.jpeg" alt="Isha Kumari" class="w-full h-full object-cover object-top" />
+
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course4.jpg" alt="JEE & NEET Preparation" />
+          </div>
+          <div class="course-body">
+            <h3>JEE & NEET Coaching</h3>
+            <p>Concept clarity, problem-solving practice & 1-on-1 doubt clearing sessions.</p>
+            <span class="course-tag">Competitive Exams</span>
+          </div>
         </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/student1.jpeg" alt="Student 1" class="w-full h-full object-cover object-top" />
+
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course5.jpg" alt="Olympiad & NTSE" />
+          </div>
+          <div class="course-body">
+            <h3>Olympiad & NTSE</h3>
+            <p>Logical reasoning, mental ability & competitive aptitude preparation.</p>
+            <span class="course-tag">School Level Exams</span>
+          </div>
         </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/student2.jpeg" alt="Student 2" class="w-full h-full object-cover object-top" />
-        </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/student3.jpeg" alt="Student 3" class="w-full h-full object-cover object-top" />
-        </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/student4.jpeg" alt="Student 4" class="w-full h-full object-cover object-top" />
-        </div>
-        <div class="img-slot gallery-tile aspect-[4/3] p-0 border-0 overflow-hidden">
-          <img src="assets/images/student5.jpeg" alt="Student 5" class="w-full h-full object-cover object-top" />
+
+        <div class="course-card">
+          <div class="course-img">
+            <img src="assets/images/course6.jpg" alt="1-on-1 Live Online Tuition" />
+          </div>
+          <div class="course-body">
+            <h3>1-on-1 Online Tuition</h3>
+            <p>Live interactive home tuition across All Bihar & Pan India from expert teachers.</p>
+            <span class="course-tag">Pan India</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
-<!-- ... existing code ... -->
-        <!-- Column 1: Logo + Intro + Social -->
-        <div class="space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="img-slot img-slot-dark w-12 h-12 rounded-full border-2 border-warmAmber/70 shrink-0 overflow-hidden">
-              <img src="assets/images/logo.png" alt="Ishan Home Tuition Logo" class="w-full h-full object-cover" />
-            </div>
-            <div>
-              <h3 class="font-serif-display font-bold text-white text-lg">Ishan Home Tuition</h3>
-<!-- ... existing code ... -->
+
+  <!-- ================= DIRECTOR'S NOTE ================= -->
+  <section class="section section-white" id="director">
+    <div class="container">
+      <div class="director-card">
+        <div>
+          <span class="pill-tag">Director's Note</span>
+          <h2>Personalised Attention for Every Child</h2>
+          <p>
+            At Ishan Home Tuition, we understand that every student learns at a different pace. In crowded classrooms, many students hesitate to ask questions and miss out on core concepts.
+          </p>
+          <p>
+            That is why we connect families across Patna—and students across India through 1-on-1 live online classes—with verified, experienced male and female home tutors. With regular monitoring and flexible timings, our goal is simple: strong fundamentals, better confidence, and consistent academic growth.
+          </p>
+          <div class="director-sign">
+            Aman Kumar
+            <span>Director, Ishan Home Tuition (Estd: 10 August 2026)</span>
+          </div>
+        </div>
+        <div class="director-img">
+          <img src="assets/images/Aman%20Kumar.jpeg" alt="Aman Kumar - Director, Ishan Home Tuition" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REGISTER AS TUTOR BANNER ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="tutor-banner">
+        <span class="pill-tag">Hiring Teachers</span>
+        <h2>Register as a Tuition Teacher.</h2>
+        <p>Passionate about teaching in Patna or online? Join Ishan Home Tuition's growing team of dedicated educators.</p>
+        <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20register%20as%20a%20Tuition%20Teacher." target="_blank" class="btn btn-primary">
+          Enquire Now on WhatsApp →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FACULTY ================= -->
+  <section class="section section-white" id="faculty">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill-tag">Our Team</span>
+        <h2>Meet Our Director & Faculty</h2>
+        <p>Dedicated educators committed to building strong fundamentals and academic confidence.</p>
+      </div>
+
+      <div class="faculty-grid">
+        <div class="f-card">
+          <div class="f-img">
+            <img src="assets/images/Aman%20Kumar.jpeg" alt="Aman Kumar" />
+          </div>
+          <div class="f-info">
+            <h3>Aman Kumar</h3>
+            <p>Director</p>
+          </div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-img">
+            <img src="assets/images/Kailash%20Kumar.jpeg" alt="Kailash Kumar" />
+          </div>
+          <div class="f-info">
+            <h3>Kailash Kumar</h3>
+            <p>Senior Faculty</p>
+          </div>
+        </div>
+
+        <div class="f-card">
+          <div class="f-img">
+            <img src="assets/images/Isha%20Kumari.jpeg" alt="Isha Kumari" />
+          </div>
+          <div class="f-info">
+            <h3>Isha Kumari</h3>
+            <p>Senior Faculty</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AREAS COVERED ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="areas-box">
+        <span class="pill-tag" style="background: rgba(255,255,255,0.12); color:#F7DA96;">Service Areas</span>
+        <h3>Offline Home Tuition in Patna & Online Pan India</h3>
+        <p>We provide experienced home tutors at your doorstep across Patna and 1-on-1 live online classes nationwide.</p>
+        <div class="area-pills">
+          <span class="area-pill">Anisabad</span>
+          <span class="area-pill">Beur</span>
+          <span class="area-pill">Phulwari Sharif</span>
+          <span class="area-pill">Khagaul</span>
+          <span class="area-pill">Rajendra Nagar</span>
+          <span class="area-pill">Gardanibagh</span>
+          <span class="area-pill">Kankarbagh</span>
+          <span class="area-pill">Boring Road</span>
+          <span class="area-pill">Bailey Road</span>
+          <span class="area-pill">All Patna</span>
+          <span class="area-pill online">Online: All Bihar & Pan India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="section section-white" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill-tag">Latest Gallery</span>
+        <h2>Moments with Our Students & Faculty</h2>
+        <p>Real classroom moments, achievements, and dedicated mentoring at Ishan Home Tuition.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="g-item"><img src="assets/images/Teacher%20with%20Students.jpeg" alt="Teacher with Students" /></div>
+        <div class="g-item"><img src="assets/images/student1.jpeg" alt="Student 1" /></div>
+        <div class="g-item"><img src="assets/images/student2.jpeg" alt="Student 2" /></div>
+        <div class="g-item"><img src="assets/images/student3.jpeg" alt="Student 3" /></div>
+        <div class="g-item"><img src="assets/images/student4.jpeg" alt="Student 4" /></div>
+        <div class="g-item"><img src="assets/images/student5.jpeg" alt="Student 5" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill-tag">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers about demo classes, tutors, subjects, and timings.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-img">
+          <img src="assets/images/faq.jpg" alt="Ishan Home Tuition FAQ" />
+        </div>
+        <div>
+          <div class="faq-item open">
+            <button class="faq-q">Do you offer free demo classes? <span>+</span></button>
+            <div class="faq-a">Yes, we provide 2 Days Free Demo Classes so parents and students can evaluate the tutor before finalizing.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Which classes and boards do you cover? <span>+</span></button>
+            <div class="faq-a">We cover Nursery to Class 12th for CBSE, ICSE, BSEB (Bihar Board), and other state boards, plus JEE, NEET, Olympiad & NTSE.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Are both male and female tutors available? <span>+</span></button>
+            <div class="faq-a">Yes, experienced and verified male and female tutors are available as per your preference.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Do you provide online classes outside Patna? <span>+</span></button>
+            <div class="faq-a">Yes, we offer 1-on-1 live online classes for students across All Bihar and Pan India.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">What class schedules are available? <span>+</span></button>
+            <div class="faq-a">Both Regular (daily) and Alternate day class options are available at flexible timings.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS BAR ================= -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat">
+          <h3>2 Days</h3>
+          <p>Free Demo Classes</p>
+        </div>
+        <div class="stat">
+          <h3>Nur–12th</h3>
+          <p>All Subjects & Boards</p>
+        </div>
+        <div class="stat">
+          <h3>1-on-1</h3>
+          <p>Offline & Online Live</p>
+        </div>
+        <div class="stat">
+          <h3>2026</h3>
+          <p>Estd: 10 August</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="assets/images/logo.png" alt="Ishan Home Tuition Logo" />
+            <strong>Ishan Home Tuition</strong>
+          </div>
+          <p>
+            Igniting Minds, Fostering Growth. Reliable, personalized home tuition in Patna and 1-on-1 live online classes across India.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses & Boards</a></li>
+            <li><a href="#director">Director's Note</a></li>
+            <li><a href="#faculty">Our Faculty</a></li>
+            <li><a href="#gallery">Student Gallery</a></li>
+            <li><a href="#book-demo">Book Free Demo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>📍 Opposite Surya Mandir, Anisabad, Patna, Bihar</p>
+          <p>📱 Primary / WhatsApp: <a href="tel:+917870641775">+91 7870641775</a></p>
+          <p>☎️ Alternate: <a href="tel:+918252236565">+91 8252236565</a></p>
+          <p>🌐 ishanhometuition.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        COPYRIGHT © 2026 ISHAN HOME TUITION. ALL RIGHTS RESERVED.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="tel:+917870641775" class="float-call">📞 Call Us</a>
+  <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20book%20a%202%20Days%20Free%20Demo%20Class." target="_blank" class="float-wa" aria-label="WhatsApp Ishan Home Tuition">💬</a>
+
+  <script>
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Slideshow
+    const slides = document.querySelectorAll('.slide');
+    const dotsContainer = document.getElementById('sliderDots');
+    let currentSlide = 0;
+
+    slides.forEach((_, idx) => {
+      const dot = document.createElement('button');
+      dot.className = 'dot' + (idx === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', 'Go to slide ' + (idx + 1));
+      dot.addEventListener('click', () => goToSlide(idx));
+      dotsContainer.appendChild(dot);
+    });
+
+    const dots = document.querySelectorAll('.dot');
+
+    function goToSlide(index) {
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+    }
+
+    function changeSlide(step) {
+      goToSlide(currentSlide + step);
+    }
+
+    setInterval(() => changeSlide(1), 4500);
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+
+    // Demo Form -> WhatsApp Redirect
+    document.getElementById('demoForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('leadName').value.trim();
+      const cls = document.getElementById('leadClass').value.trim();
+      const subject = document.getElementById('leadSubject').value.trim();
+      const phone = document.getElementById('leadPhone').value.trim();
+      const location = document.getElementById('leadLocation').value.trim();
+
+      const msg =
+        `Hello Ishan Home Tuition, I want to book a 2 Days Free Demo Class.%0A` +
+        `Name: ${encodeURIComponent(name)}%0A` +
+        `Class: ${encodeURIComponent(cls)}%0A` +
+        `Subject/Board: ${encodeURIComponent(subject)}%0A` +
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+        `Area/City: ${encodeURIComponent(location)}`;
+
+      window.open(`https://wa.me/917870641775?text=${msg}`, '_blank');
+    });
+  </script>
+</body>
+</html>
