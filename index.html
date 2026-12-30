@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ishan Home Tuition | Best Home Tuition in Patna, Bihar</title>
-  <meta name="description" content="Ishan Home Tuition in Patna, Bihar (Nursery to Class 12th). Experienced male & female tutors for CBSE, ICSE, BSEB, JEE, NEET, Olympiad & NTSE. 2 Days Free Demo Classes." />
+  <meta name="description" content="Ishan Home Tuition in Patna, Bihar (Nursery to Class 12th). Experienced male & female tutors for CBSE, ICSE, BSEB, Commerce, JEE, NEET, SSC, Banking, Railways, Defense & State Exams. 2 Days Free Demo Classes." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -63,7 +63,7 @@
     }
     .section-head {
       text-align: center;
-      max-width: 680px;
+      max-width: 700px;
       margin: 0 auto 44px;
     }
     .section-head h2 {
@@ -104,7 +104,7 @@
       display: block; font-size: 11px; color: #F3D18A;
       letter-spacing: 0.05em; text-transform: uppercase;
     }
-    .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; }
+    .nav-links { display: flex; align-items: center; gap: 20px; list-style: none; }
     .nav-links a {
       color: rgba(255, 255, 255, 0.9);
       font-size: 12.5px; font-weight: 700;
@@ -291,14 +291,48 @@
     }
     .director-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
-    /* ================= REGISTER BANNER ================= */
+    /* ================= TUTOR REGISTRATION PLANS ================= */
     .tutor-banner {
       background: var(--white); border: 1.5px solid var(--border);
-      border-radius: 22px; padding: 48px 28px; text-align: center; box-shadow: var(--shadow);
+      border-radius: 22px; padding: 44px 32px; text-align: center; box-shadow: var(--shadow);
     }
-    .tutor-banner h2 { font-size: clamp(28px, 4vw, 40px); color: var(--emerald); margin-bottom: 10px; }
-    .tutor-banner p { color: var(--muted); max-width: 560px; margin: 0 auto 24px; font-size: 15px; }
-    .tnc-link { display: block; margin-top: 12px; font-size: 12.5px; font-weight: 700; color: var(--amber); }
+    .tutor-banner h2 { font-size: clamp(28px, 4vw, 38px); color: var(--emerald); margin-bottom: 8px; }
+    .tutor-banner > p { color: var(--muted); max-width: 600px; margin: 0 auto 30px; font-size: 15px; }
+    .plans-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+      text-align: left; max-width: 860px; margin: 0 auto 24px;
+    }
+    .plan-card {
+      background: var(--cream-card); border: 1.5px solid var(--border);
+      border-radius: 18px; padding: 28px 24px; position: relative;
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: all 0.28s ease;
+    }
+    .plan-card:hover { transform: translateY(-5px); border-color: var(--amber); box-shadow: var(--shadow-hover); }
+    .plan-card.featured {
+      background: #FFFDF5; border: 2px solid var(--amber);
+      box-shadow: 0 10px 28px rgba(217, 155, 38, 0.14);
+    }
+    .plan-badge {
+      display: inline-block; font-size: 11px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em;
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+      background: rgba(15,47,40,0.08); color: var(--emerald);
+      width: fit-content;
+    }
+    .plan-card.featured .plan-badge { background: var(--amber); color: var(--emerald-dark); }
+    .plan-card h3 { font-size: 22px; color: var(--emerald); margin-bottom: 4px; }
+    .plan-price {
+      font-family: 'Fraunces', serif; font-size: 32px; font-weight: 700;
+      color: var(--terracotta); margin: 8px 0 14px;
+    }
+    .plan-price span { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; color: var(--muted); font-weight: 600; }
+    .plan-list { list-style: none; margin-bottom: 22px; display: grid; gap: 9px; font-size: 14px; color: var(--text); }
+    .plan-list li { display: flex; gap: 8px; align-items: flex-start; }
+    .tnc-link {
+      display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700;
+      color: var(--terracotta); text-decoration: underline; cursor: pointer;
+    }
 
     /* ================= 3 DETAILED FEATURE CARDS ================= */
     .detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
@@ -319,18 +353,34 @@
     }
     .d-card p { font-size: 13.5px; color: var(--muted); }
 
-    /* ================= ABOUT US + MISSION & VISION ================= */
+    /* ================= ABOUT US + YOUTUBE VIDEO ================= */
     .about-card {
       background: var(--white); border: 1.5px solid var(--border);
       border-radius: 22px; padding: 36px; box-shadow: var(--shadow);
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center;
       margin-bottom: 24px;
     }
     .about-card h3 { font-size: 22px; color: var(--emerald); margin-bottom: 12px; }
     .about-card p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
-    .about-img { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
-    .about-img img { width: 100%; height: 100%; object-fit: cover; }
-
+    .video-box {
+      border-radius: 16px; overflow: hidden; box-shadow: var(--shadow);
+      background: var(--emerald-dark); aspect-ratio: 16 / 9;
+      position: relative; display: grid; place-items: center;
+    }
+    .video-box iframe { width: 100%; height: 100%; border: 0; }
+    .video-fallback {
+      position: relative; width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: var(--white); text-align: center; padding: 20px;
+      background: linear-gradient(rgba(10,33,28,0.68), rgba(10,33,28,0.82)), url('assets/images/Poster.jpeg') center/cover;
+    }
+    .play-circle {
+      width: 62px; height: 62px; border-radius: 50%;
+      background: #FF0000; color: #fff; display: grid; place-items: center;
+      font-size: 24px; margin-bottom: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      transition: transform 0.2s ease;
+    }
+    .video-fallback:hover .play-circle { transform: scale(1.1); }
     .mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
     .mv-card {
       background: var(--white); border: 1.5px solid var(--border);
@@ -353,7 +403,18 @@
     .f-info h3 { font-size: 20px; color: var(--emerald); }
     .f-info p { font-size: 13.5px; color: var(--terracotta); font-weight: 700; margin-top: 2px; }
 
-    /* ================= GALLERY ================= */
+    /* ================= GALLERY WITH PHOTOS / VIDEOS TABS ================= */
+    .gallery-tabs {
+      display: flex; justify-content: center; gap: 12px; margin-bottom: 28px;
+    }
+    .g-tab {
+      padding: 9px 22px; border-radius: 999px; font-weight: 700; font-size: 13.5px;
+      border: 1.5px solid var(--border); background: var(--white); color: var(--emerald);
+      cursor: pointer; transition: all 0.2s ease;
+    }
+    .g-tab.active, .g-tab:hover {
+      background: var(--emerald); color: var(--white); border-color: var(--emerald);
+    }
     .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .g-item {
       border-radius: 16px; overflow: hidden; border: 2px solid var(--white);
@@ -361,6 +422,10 @@
     }
     .g-item img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.4s ease; }
     .g-item:hover img { transform: scale(1.07); }
+    .gallery-videos {
+      display: none; grid-template-columns: repeat(2, 1fr); gap: 22px;
+    }
+    .gallery-videos.active { display: grid; }
 
     /* ================= TESTIMONIALS SLIDER ================= */
     .testimonials {
@@ -419,6 +484,23 @@
     .area-pill:hover { background: var(--amber); color: var(--emerald-dark); border-color: var(--amber); }
     .area-pill.online { background: var(--terracotta); border-color: var(--terracotta); }
 
+    /* ================= CONTACT & INTERACTIVE MAP ================= */
+    .contact-grid {
+      display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: stretch;
+    }
+    .contact-card {
+      background: var(--white); border: 1.5px solid var(--border);
+      border-radius: 20px; padding: 30px; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; justify-content: center; gap: 14px;
+    }
+    .contact-item { display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; }
+    .contact-item strong { color: var(--emerald); display: block; }
+    .map-frame {
+      border-radius: 20px; overflow: hidden; border: 1.5px solid var(--border);
+      box-shadow: var(--shadow); min-height: 290px; background: var(--white);
+    }
+    .map-frame iframe { width: 100%; height: 100%; min-height: 290px; border: 0; }
+
     /* ================= FAQ ================= */
     .faq-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: center; }
     .faq-img { border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); border: 4px solid var(--white); }
@@ -435,6 +517,27 @@
     .faq-item.open .faq-a { display: block; }
     .faq-item.open { border-color: var(--amber); }
 
+    /* ================= TERMS & CONDITIONS MODAL ================= */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(10,33,28,0.72);
+      z-index: 2000; display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--white); border-radius: 20px; max-width: 680px; width: 100%;
+      max-height: 85vh; overflow-y: auto; padding: 32px; position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px; width: 34px; height: 34px;
+      border-radius: 50%; border: none; background: var(--cream);
+      font-size: 18px; cursor: pointer; color: var(--emerald); font-weight: 700;
+    }
+    .modal-box h3 { font-size: 24px; color: var(--emerald); margin-bottom: 14px; }
+    .modal-box h4 { font-size: 15px; color: var(--terracotta); margin: 16px 0 6px; }
+    .modal-box p, .modal-box li { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+    .modal-box ul { padding-left: 18px; }
+
     /* ================= STATS BAR ================= */
     .stats-bar { background: var(--emerald); color: var(--white); padding: 44px 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
@@ -444,16 +547,26 @@
     /* ================= FOOTER ================= */
     .site-footer { background: var(--emerald-dark); color: rgba(255,255,255,0.84); padding: 62px 0 24px; }
     .footer-grid {
-      display: grid; grid-template-columns: 1.3fr 0.8fr 1fr;
+      display: grid; grid-template-columns: 1.3fr 0.8fr 1.1fr;
       gap: 40px; padding-bottom: 38px; border-bottom: 1px solid rgba(255,255,255,0.1);
     }
     .footer-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
     .footer-logo img { width: 52px; height: 52px; border-radius: 50%; border: 2px solid var(--amber); background: var(--white); }
     .footer-logo strong { font-family: 'Fraunces', serif; font-size: 20px; color: var(--white); }
+    .follow-us { margin-top: 18px; }
+    .follow-us span { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--amber); font-weight: 700; margin-bottom: 10px; }
+    .social-row { display: flex; gap: 12px; align-items: center; }
+    .social-icon {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18);
+      display: grid; place-items: center; color: var(--white); transition: all 0.2s ease;
+    }
+    .social-icon:hover { background: var(--amber); color: var(--emerald-dark); border-color: var(--amber); transform: translateY(-2px); }
     .site-footer h4 { color: var(--amber); font-size: 15px; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.05em; }
     .footer-links { list-style: none; display: grid; gap: 9px; font-size: 14.5px; }
     .footer-links a:hover { color: var(--amber); }
     .footer-contact p { margin-bottom: 10px; font-size: 14.5px; }
+    .map-link { color: #F7DA96; font-weight: 700; font-size: 13px; text-decoration: underline; display: inline-block; margin-top: 2px; }
     .footer-bottom { text-align: center; padding-top: 22px; font-size: 12.5px; color: rgba(255,255,255,0.6); }
 
     /* ================= FLOATING BUTTONS ================= */
@@ -467,13 +580,13 @@
       position: fixed; right: 16px; bottom: 20px; z-index: 990;
       width: 56px; height: 56px; border-radius: 50%; background: #25D366; color: var(--white);
       display: grid; place-items: center; box-shadow: 0 8px 24px rgba(37,211,102,0.45);
-      font-size: 26px; transition: transform 0.2s ease;
+      transition: transform 0.2s ease;
     }
     .float-wa:hover { transform: scale(1.08); }
 
     /* ================= RESPONSIVE ================= */
     @media (max-width: 960px) {
-      .hero-grid, .director-card, .about-card, .process-grid, .faq-grid, .footer-grid { grid-template-columns: 1fr; }
+      .hero-grid, .director-card, .about-card, .process-grid, .faq-grid, .contact-grid, .footer-grid, .plans-grid, .gallery-videos.active { grid-template-columns: 1fr; }
       .highlights-grid, .courses-grid, .detail-grid, .faculty-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
       .mv-grid { grid-template-columns: 1fr; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
@@ -487,7 +600,7 @@
       }
       .nav-links.open { display: flex; }
       .highlights-grid, .courses-grid, .detail-grid, .faculty-grid, .gallery-grid, .form-grid { grid-template-columns: 1fr; }
-      .director-card, .about-card, .process-card { padding: 24px; }
+      .director-card, .about-card, .process-card, .tutor-banner { padding: 24px; }
     }
   </style>
 </head>
@@ -508,8 +621,9 @@
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#courses">Courses</a></li>
+        <li><a href="#tutor-plans">Tutor Plans</a></li>
         <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact-section">Contact</a></li>
         <li><a href="#book-demo" class="nav-cta">Book Demo</a></li>
       </ul>
     </div>
@@ -524,7 +638,7 @@
           <div class="slide-caption">
             <span class="badge">Estd: 10 August 2026 • Patna, Bihar</span>
             <h2>Welcome to Ishan Home Tuition</h2>
-            <p>Nursery to Class 12th • CBSE, ICSE, BSEB & Competitive Exams</p>
+            <p>Nursery to Class 12th • CBSE, ICSE, BSEB, Commerce & Competitive Exams</p>
           </div>
         </div>
       </div>
@@ -547,8 +661,8 @@
         <div class="container">
           <div class="slide-caption">
             <span class="badge">All Bihar & Pan India Online</span>
-            <h2>Special Focus on Maths, Science & English</h2>
-            <p>Strong foundation for Boards, JEE, NEET, Olympiad & NTSE</p>
+            <h2>Boards + JEE, NEET, SSC, Banking & Railways</h2>
+            <p>Personalised 1-on-1 mentoring for every academic and exam goal</p>
           </div>
         </div>
       </div>
@@ -571,11 +685,11 @@
           <p class="hero-sub">→ Bringing Education to Your Doorstep</p>
           <p class="hero-meta">
             Director: <strong>Aman Kumar</strong> &nbsp;|&nbsp; Opposite Surya Mandir, Anisabad, Patna<br />
-            Nursery to 12th • CBSE, ICSE, BSEB & Other State Boards
+            Nursery to 12th (Science, Commerce & Arts) • CBSE, ICSE, BSEB & Competitive Exams
           </p>
           <div class="hero-actions">
             <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20book%20a%202%20Days%20Free%20Demo%20Class." target="_blank" class="btn btn-primary">Book Free Demo →</a>
-            <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20join%20as%20a%20Tutor." target="_blank" class="btn btn-outline">Become a Tutor</a>
+            <a href="#tutor-plans" class="btn btn-outline">Become a Tutor</a>
           </div>
         </div>
         <div class="demo-card">
@@ -584,8 +698,8 @@
           <form id="demoForm">
             <div class="form-grid">
               <div class="form-group"><input type="text" id="leadName" class="form-control" placeholder="Your Name" required /></div>
-              <div class="form-group"><input type="text" id="leadClass" class="form-control" placeholder="Your Class" required /></div>
-              <div class="form-group"><input type="text" id="leadSubject" class="form-control" placeholder="Enter Subject" required /></div>
+              <div class="form-group"><input type="text" id="leadClass" class="form-control" placeholder="Your Class / Exam" required /></div>
+              <div class="form-group"><input type="text" id="leadSubject" class="form-control" placeholder="Subject / Stream" required /></div>
               <div class="form-group"><input type="tel" id="leadPhone" class="form-control" placeholder="Contact Number" required /></div>
               <div class="form-group full"><input type="text" id="leadLocation" class="form-control" placeholder="Enter Location (Patna Area / Online)" required /></div>
             </div>
@@ -630,12 +744,12 @@
     <div class="container">
       <div class="section-head">
         <span class="pill-tag">Top Categories</span>
-        <h2>Pick the right category Build your career</h2>
-        <p>Complete academic support for Nursery to Class 12th across CBSE, ICSE, BSEB & competitive exams.</p>
+        <h2>Pick the right category & build your career</h2>
+        <p>Complete academic support for Nursery to Class 12th across CBSE, ICSE, BSEB, Commerce & competitive exams.</p>
       </div>
       <div class="courses-grid">
         <div class="course-card">
-          <div class="course-img"><img src="assets/images/course1.jpg" alt="Nursery to 12th" /></div>
+          <div class="course-img"><img src="assets/images/course1.jpg" alt="Nursery to Class 8th" /></div>
           <div class="course-body"><h3>Nursery to Class 8th</h3><p>All subjects including Maths, Science, English, Hindi & Computer.</p></div>
         </div>
         <div class="course-card">
@@ -643,16 +757,16 @@
           <div class="course-body"><h3>Class 9th & 10th Boards</h3><p>Special focus on Maths, Science & English for CBSE, ICSE & BSEB.</p></div>
         </div>
         <div class="course-card">
-          <div class="course-img"><img src="assets/images/course3.jpg" alt="Class 11th & 12th" /></div>
-          <div class="course-body"><h3>Class 11th & 12th</h3><p>Expert tutors for Physics, Chemistry, Biology, Maths & Arts.</p></div>
+          <div class="course-img"><img src="assets/images/course3.jpg" alt="Class 11th & 12th Science Commerce Arts" /></div>
+          <div class="course-body"><h3>Class 11th & 12th</h3><p>Physics, Chemistry, Biology, Maths, <strong>Commerce</strong> (Accounts, Eco, BST) & Arts.</p></div>
         </div>
         <div class="course-card">
-          <div class="course-img"><img src="assets/images/course4.jpg" alt="JEE & NEET" /></div>
-          <div class="course-body"><h3>JEE & NEET</h3><p>Concept clarity, problem solving & 1-on-1 doubt clearing.</p></div>
+          <div class="course-img"><img src="assets/images/course4.jpg" alt="JEE, NEET, Olympiad & NTSE" /></div>
+          <div class="course-body"><h3>JEE, NEET & Olympiad</h3><p>Concept clarity, NTSE aptitude, problem solving & 1-on-1 doubt clearing.</p></div>
         </div>
         <div class="course-card">
-          <div class="course-img"><img src="assets/images/course5.jpg" alt="Olympiad & NTSE" /></div>
-          <div class="course-body"><h3>Olympiad & NTSE</h3><p>Logical reasoning, mental ability & competitive exams.</p></div>
+          <div class="course-img"><img src="assets/images/course5.jpg" alt="General Competitive Exams" /></div>
+          <div class="course-body"><h3>General Competitive Exams</h3><p>Focused coaching for <strong>SSC, Banking, Railways, Defense & State Exams</strong>.</p></div>
         </div>
         <div class="course-card">
           <div class="course-img"><img src="assets/images/course6.jpg" alt="Online Live Tuition" /></div>
@@ -687,14 +801,53 @@
     </div>
   </section>
 
-  <!-- ================= REGISTER AS TUTOR BANNER ================= -->
-  <section class="section">
+  <!-- ================= REGISTER AS TUTOR (BOTH PLANS) ================= -->
+  <section class="section" id="tutor-plans">
     <div class="container">
       <div class="tutor-banner">
+        <span class="pill-tag">Join As A Tutor</span>
         <h2>Register as a Tuition Teacher.</h2>
-        <p>Passionate about teaching in Patna or online? Join our growing team of dedicated educators.</p>
-        <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20register%20as%20a%20Tuition%20Teacher." target="_blank" class="btn btn-primary">ENQUIRE NOW</a>
-        <a href="#contact" class="tnc-link">Terms & Conditions</a>
+        <p>Choose the tutor registration plan that works best for you and start receiving verified home tuition leads in Patna & online.</p>
+
+        <div class="plans-grid">
+          <!-- Plan 1 -->
+          <div class="plan-card">
+            <div>
+              <span class="plan-badge">Plan 1 • Standard</span>
+              <h3>Free Registration Plan</h3>
+              <div class="plan-price">₹0 <span>/ Joining Fee</span></div>
+              <ul class="plan-list">
+                <li>✔ <strong>100% first-month</strong> service charge deduction</li>
+                <li>✔ Verified tuition leads in Patna & online</li>
+                <li>✖ No lifetime validity</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20join%20with%20the%20Free%20Registration%20Plan%20(100%25%20first-month%20deduction)." target="_blank" class="btn btn-outline" style="color: var(--emerald); border-color: var(--emerald); width: 100%;">
+              Apply for Free Plan →
+            </a>
+          </div>
+
+          <!-- Plan 2 -->
+          <div class="plan-card featured">
+            <div>
+              <span class="plan-badge">★ Recommended • Lifetime</span>
+              <h3>Lifetime Registration Plan</h3>
+              <div class="plan-price">₹1,000 <span>/ One-Time (Non-Refundable)</span></div>
+              <ul class="plan-list">
+                <li>✔ Only <strong>50% first-month</strong> service charge deduction</li>
+                <li>✔ <strong>Lifetime validity</strong> on tutor membership</li>
+                <li>✔ Priority access to Patna & online student leads</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20register%20with%20the%20%E2%82%B91%2C000%20Non-Refundable%20Lifetime%20Registration%20Plan%20(50%25%20first-month%20deduction)." target="_blank" class="btn btn-primary" style="width: 100%;">
+              Apply for ₹1,000 Lifetime Plan →
+            </a>
+          </div>
+        </div>
+
+        <button type="button" class="tnc-link" style="background:none; border:none;" onclick="openModal('termsModal')">
+          Read Tutor Terms & Conditions & Refund Policy
+        </button>
       </div>
     </div>
   </section>
@@ -715,14 +868,14 @@
         </div>
         <div class="d-card">
           <div class="d-icon">🏆</div>
-          <h3>Tailored Tutoring | All Subjects Covered | Board Ready</h3>
-          <p>From Nursery basics to Class 12th Boards, JEE, NEET, Olympiad & NTSE—experienced male and female tutors cover all subjects with focus.</p>
+          <h3>School Boards + Govt. Exams | All Subjects Covered</h3>
+          <p>From Nursery basics to Class 12th (Science, Commerce & Arts), JEE, NEET, Olympiad, NTSE, SSC, Banking, Railways, Defense & State Exams.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= ABOUT US + MISSION & VISION ================= -->
+  <!-- ================= ABOUT US + YOUTUBE VIDEO ================= -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-head">
@@ -733,14 +886,24 @@
         <div>
           <h3>🏠 About Ishan Home Tuition</h3>
           <p>
-            Established on 10 August 2026 under the leadership of Director <strong>Aman Kumar</strong>, Ishan Home Tuition is dedicated to delivering trustworthy, result-oriented home tutoring services across Patna, Bihar, along with 1-on-1 live online classes across India.
+            Established on 10 August 2026 under the leadership of Director <strong>Aman Kumar</strong>, Ishan Home Tuition delivers trustworthy, result-oriented home tutoring services across Patna, Bihar, along with 1-on-1 live online classes across India.
           </p>
           <p>
             We offer <strong>2 Days Free Demo Classes</strong> so parents and students can experience our teaching quality firsthand before getting started.
           </p>
+          <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="btn btn-primary" style="margin-top: 8px; padding: 10px 20px; font-size: 13.5px;">
+            ▶ Watch Our Story on YouTube
+          </a>
         </div>
-        <div class="about-img">
-          <img src="assets/images/Poster.jpeg" alt="Ishan Home Tuition Poster" />
+        <div class="video-box">
+          <!-- Apna exact YouTube Video ID yahan paste karke iframe uncomment kar sakte hain:
+          <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE" allowfullscreen></iframe>
+          -->
+          <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="video-fallback">
+            <div class="play-circle">▶</div>
+            <strong style="font-size: 16px;">Watch Our Story</strong>
+            <span style="font-size: 12.5px; color: rgba(255,255,255,0.85);">@ishanhometuition on YouTube</span>
+          </a>
         </div>
       </div>
       <div class="mv-grid">
@@ -781,7 +944,7 @@
     </div>
   </section>
 
-  <!-- ================= GALLERY ================= -->
+  <!-- ================= GALLERY (PHOTOS / VIDEOS TABS) ================= -->
   <section class="section" id="gallery">
     <div class="container">
       <div class="section-head">
@@ -789,13 +952,36 @@
         <h2>Explore our latest gallery to see the impact</h2>
         <p>Real moments with our students and faculty at Ishan Home Tuition.</p>
       </div>
-      <div class="gallery-grid">
+
+      <div class="gallery-tabs">
+        <button class="g-tab active" onclick="switchGallery('photos', this)">📷 Photos</button>
+        <button class="g-tab" onclick="switchGallery('videos', this)">🎬 Videos</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryPhotos">
         <div class="g-item"><img src="assets/images/Teacher%20with%20Students.jpeg" alt="Teacher with Students" /></div>
         <div class="g-item"><img src="assets/images/student1.jpeg" alt="Student 1" /></div>
         <div class="g-item"><img src="assets/images/student2.jpeg" alt="Student 2" /></div>
         <div class="g-item"><img src="assets/images/student3.jpeg" alt="Student 3" /></div>
         <div class="g-item"><img src="assets/images/student4.jpeg" alt="Student 4" /></div>
         <div class="g-item"><img src="assets/images/student5.jpeg" alt="Student 5" /></div>
+      </div>
+
+      <div class="gallery-videos" id="galleryVideos">
+        <div class="video-box">
+          <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="video-fallback">
+            <div class="play-circle">▶</div>
+            <strong>Classroom & Student Stories</strong>
+            <span style="font-size: 12.5px; color: rgba(255,255,255,0.85);">Visit our YouTube Channel</span>
+          </a>
+        </div>
+        <div class="video-box">
+          <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="video-fallback">
+            <div class="play-circle">▶</div>
+            <strong>Demo & Tips Shorts</strong>
+            <span style="font-size: 12.5px; color: rgba(255,255,255,0.85);">@ishanhometuition</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -846,10 +1032,10 @@
         </div>
         <div class="process-card">
           <h3>👨‍🏫 For Tutor</h3>
-          <div class="step"><div class="step-num">1</div><div><h4>Join Us</h4><p>Reach out on WhatsApp if you are passionate about teaching in Patna or online.</p></div></div>
+          <div class="step"><div class="step-num">1</div><div><h4>Choose a Plan & Join</h4><p>Pick between our Free Plan (100% 1st-month) or ₹1,000 Lifetime Plan (50% 1st-month).</p></div></div>
           <div class="step"><div class="step-num">2</div><div><h4>Create Tutor Profile</h4><p>Share your subjects, qualification, experience, and preferred locations.</p></div></div>
           <div class="step"><div class="step-num">3</div><div><h4>Schedule A Lesson</h4><p>Get connected with nearby students or 1-on-1 online tuition opportunities.</p></div></div>
-          <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20join%20as%20a%20Tutor." target="_blank" class="btn btn-amber" style="margin-top: 8px;">Join as Tutor →</a>
+          <a href="#tutor-plans" class="btn btn-amber" style="margin-top: 8px;">View Tutor Plans →</a>
         </div>
       </div>
     </div>
@@ -879,8 +1065,33 @@
     </div>
   </section>
 
+  <!-- ================= CONTACT & INTERACTIVE GOOGLE MAP ================= -->
+  <section class="section" id="contact-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill-tag">Contact & Location</span>
+        <h2>Visit or Reach Out to Us</h2>
+        <p>Get in touch for home tuition demo classes, online batches, or tutor registration.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-item"><span>📍</span><div><strong>Office Address</strong>Opposite Surya Mandir, Anisabad, Patna, Bihar</div></div>
+          <div class="contact-item"><span>📱</span><div><strong>Primary / WhatsApp</strong><a href="tel:+917870641775">+91 7870641775</a></div></div>
+          <div class="contact-item"><span>☎️</span><div><strong>Alternate Number</strong><a href="tel:+918252236565">+91 8252236565</a></div></div>
+          <div class="contact-item"><span>✉️</span><div><strong>Email Address</strong><a href="mailto:Ishanhometuition@gmail.com">Ishanhometuition@gmail.com</a></div></div>
+          <div style="margin-top: 8px;">
+            <a href="https://maps.google.com/?q=Surya+Mandir+Anisabad+Patna+Bihar" target="_blank" class="btn btn-primary" style="padding: 10px 20px; font-size: 13.5px;">Get Directions on Google Maps →</a>
+          </div>
+        </div>
+        <div class="map-frame">
+          <iframe src="https://maps.google.com/maps?q=Surya%20Mandir%20Anisabad%20Patna%20Bihar&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ishan Home Tuition Location Map"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= FAQ ================= -->
-  <section class="section" id="faq">
+  <section class="section section-white" id="faq">
     <div class="container">
       <div class="section-head">
         <span class="pill-tag">FAQ</span>
@@ -890,8 +1101,8 @@
         <div class="faq-img"><img src="assets/images/faq.jpg" alt="Ishan Home Tuition FAQ" /></div>
         <div>
           <div class="faq-item open"><button class="faq-q">Do you offer free demo classes? <span>+</span></button><div class="faq-a">Yes, we provide 2 Days Free Demo Classes before finalizing your admission.</div></div>
-          <div class="faq-item"><button class="faq-q">Which classes and boards do you cover? <span>+</span></button><div class="faq-a">Nursery to Class 12th (CBSE, ICSE, BSEB & Other State Boards), plus JEE, NEET, Olympiad & NTSE.</div></div>
-          <div class="faq-item"><button class="faq-q">Are both male and female tutors available? <span>+</span></button><div class="faq-a">Yes, verified and experienced male & female tutors are available as per preference.</div></div>
+          <div class="faq-item"><button class="faq-q">Which classes, streams and exams do you cover? <span>+</span></button><div class="faq-a">Nursery to Class 12th (CBSE, ICSE, BSEB & Other State Boards — Science, Commerce & Arts), plus JEE, NEET, Olympiad, NTSE, SSC, Banking, Railways, Defense & State Exams.</div></div>
+          <div class="faq-item"><button class="faq-q">What are the tutor registration plans? <span>+</span></button><div class="faq-a">We offer two plans: (1) Free Registration Plan with 100% first-month service charge deduction (no lifetime validity), and (2) ₹1,000 Non-Refundable Lifetime Registration Plan with 50% first-month service charge deduction.</div></div>
           <div class="faq-item"><button class="faq-q">Do you offer online classes outside Patna? <span>+</span></button><div class="faq-a">Yes, 1-on-1 live online classes are available across All Bihar and Pan India.</div></div>
         </div>
       </div>
@@ -903,7 +1114,7 @@
     <div class="container">
       <div class="stats-grid">
         <div class="stat"><h3>2 Days</h3><p>Free Demo Classes</p></div>
-        <div class="stat"><h3>Nur–12th</h3><p>All Subjects & Boards</p></div>
+        <div class="stat"><h3>Nur–12th</h3><p>Science, Commerce & Arts</p></div>
         <div class="stat"><h3>1-on-1</h3><p>Offline & Online Live</p></div>
         <div class="stat"><h3>2026</h3><p>Estd: 10 August</p></div>
       </div>
@@ -920,24 +1131,46 @@
             <strong>Ishan Home Tuition</strong>
           </div>
           <p>Igniting Minds, Fostering Growth. Reliable, personalized home tuition in Patna and 1-on-1 live online classes across India.</p>
+          <div class="follow-us">
+            <span>Follow Us</span>
+            <div class="social-row">
+              <!-- Instagram -->
+              <a href="https://www.instagram.com/ishanhometuition" target="_blank" class="social-icon" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <!-- Facebook -->
+              <a href="https://www.facebook.com/share/1FQ6cf5nq4/" target="_blank" class="social-icon" aria-label="Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+              </a>
+              <!-- YouTube -->
+              <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="social-icon" aria-label="YouTube">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
         <div>
           <h4>Quick Links</h4>
           <ul class="footer-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About Us</a></li>
-            <li><a href="#courses">Courses</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#book-demo">Book Demo</a></li>
-            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#courses">Courses & Exams</a></li>
+            <li><a href="#tutor-plans">Tutor Registration Plans</a></li>
+            <li><a href="#gallery">Photos & Videos</a></li>
+            <li><a href="#contact-section">Contact Us</a></li>
+            <li><a href="javascript:void(0)" onclick="openModal('termsModal')">Tutor Terms & Conditions</a></li>
+            <li><a href="javascript:void(0)" onclick="openModal('privacyModal')">Privacy & Refund Policy</a></li>
           </ul>
         </div>
         <div class="footer-contact">
           <h4>Contact Us</h4>
-          <p>📍 Opposite Surya Mandir, Anisabad, Patna, Bihar</p>
+          <p>
+            📍 Opposite Surya Mandir, Anisabad, Patna, Bihar<br />
+            <a href="https://maps.google.com/?q=Surya+Mandir+Anisabad+Patna+Bihar" target="_blank" class="map-link">View on Google Maps →</a>
+          </p>
           <p>📱 WhatsApp: <a href="tel:+917870641775">+91 7870641775</a></p>
           <p>☎️ Alternate: <a href="tel:+918252236565">+91 8252236565</a></p>
-          <p>🌐 ishanhometuition.com</p>
+          <p>✉️ Email: <a href="mailto:Ishanhometuition@gmail.com">Ishanhometuition@gmail.com</a></p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -946,14 +1179,43 @@
     </div>
   </footer>
 
+  <!-- Tutor Terms & Conditions Modal -->
+  <div class="modal-backdrop" id="termsModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('termsModal')">×</button>
+      <h3>Tutor Terms & Conditions</h3>
+      <h4>1. Registration Plans</h4>
+      <ul>
+        <li><strong>Free Registration Plan:</strong> ₹0 joining fee. <strong>100% first-month</strong> service charge deduction applies on assigned tuition. This plan does not include lifetime validity.</li>
+        <li><strong>₹1,000 Lifetime Registration Plan:</strong> One-time <strong>non-refundable</strong> fee of ₹1,000. Only <strong>50% first-month</strong> service charge deduction applies, with lifetime membership validity.</li>
+      </ul>
+      <h4>2. Service Charge & Refund Policy</h4>
+      <p>The ₹1,000 Lifetime Registration fee is strictly non-refundable once registered. Service charge deductions apply solely to the first month's tuition fee of a confirmed student.</p>
+      <h4>3. Tutor Conduct & Punctuality</h4>
+      <p>Tutors must maintain punctuality, professional behavior, and regular communication with parents regarding student progress. Any breach of trust or misconduct may lead to membership termination.</p>
+    </div>
+  </div>
+
+  <!-- Privacy & Refund Policy Modal -->
+  <div class="modal-backdrop" id="privacyModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('privacyModal')">×</button>
+      <h3>Privacy & Refund Policy</h3>
+      <h4>1. Privacy Policy</h4>
+      <p>Information submitted through our enquiry or WhatsApp forms (name, class, subject, phone number, and location) is used strictly to arrange home tuition demo classes or tutor onboarding. We do not sell your personal details to third parties.</p>
+      <h4>2. Refund Policy</h4>
+      <p>Registration fees paid under the ₹1,000 Lifetime Tutor Registration Plan are non-refundable. Parents are encouraged to use our 2 Days Free Demo Classes before confirming admission.</p>
+    </div>
+  </div>
+
   <!-- Floating Buttons -->
   <a href="tel:+917870641775" class="float-call">📞 Call Us</a>
   <a href="https://wa.me/917870641775?text=Hello%20Ishan%20Home%20Tuition%2C%20I%20want%20to%20book%20a%202%20Days%20Free%20Demo%20Class." target="_blank" class="float-wa" aria-label="WhatsApp Ishan Home Tuition">
-  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
-    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.199 1.608 6.026L.054 23.69l5.802-1.522C7.638 23.368 9.79 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.956 0-3.873-.525-5.546-1.518l-.397-.236-3.443.903.919-3.356-.259-.412A9.774 9.774 0 0 1 2.182 12c0-5.414 4.404-9.818 9.818-9.818 2.622 0 5.087 1.021 6.941 2.875 1.855 1.855 2.877 4.32 2.877 6.943 0 5.414-4.404 9.818-9.818 9.818z"/>
-  </svg>
-</a>
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.199 1.608 6.026L.054 23.69l5.802-1.522C7.638 23.368 9.79 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.956 0-3.873-.525-5.546-1.518l-.397-.236-3.443.903.919-3.356-.259-.412A9.774 9.774 0 0 1 2.182 12c0-5.414 4.404-9.818 9.818-9.818 2.622 0 5.087 1.021 6.941 2.875 1.855 1.855 2.877 4.32 2.877 6.943 0 5.414-4.404 9.818-9.818 9.818z"/>
+    </svg>
+  </a>
 
   <script>
     // Mobile Menu
@@ -983,6 +1245,21 @@
     function changeSlide(step) { goToSlide(currentSlide + step); }
     setInterval(() => changeSlide(1), 4500);
 
+    // Gallery Photos / Videos Tabs
+    function switchGallery(type, btn) {
+      document.querySelectorAll('.g-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const photos = document.getElementById('galleryPhotos');
+      const videos = document.getElementById('galleryVideos');
+      if (type === 'photos') {
+        photos.style.display = 'grid';
+        videos.classList.remove('active');
+      } else {
+        photos.style.display = 'none';
+        videos.classList.add('active');
+      }
+    }
+
     // Testimonials Slider
     const tSlides = document.querySelectorAll('.testi-slide');
     let tIndex = 0;
@@ -997,6 +1274,13 @@
       btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
     });
 
+    // Modals (Terms & Privacy)
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    document.querySelectorAll('.modal-backdrop').forEach(m => {
+      m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('open'); });
+    });
+
     // Demo Form -> WhatsApp
     document.getElementById('demoForm').addEventListener('submit', function(e) {
       e.preventDefault();
@@ -1008,8 +1292,8 @@
       const msg =
         `Hello Ishan Home Tuition, I want to book a 2 Days Free Demo Class.%0A` +
         `Name: ${encodeURIComponent(name)}%0A` +
-        `Class: ${encodeURIComponent(cls)}%0A` +
-        `Subject: ${encodeURIComponent(subject)}%0A` +
+        `Class/Exam: ${encodeURIComponent(cls)}%0A` +
+        `Subject/Stream: ${encodeURIComponent(subject)}%0A` +
         `Phone: ${encodeURIComponent(phone)}%0A` +
         `Location: ${encodeURIComponent(location)}`;
       window.open(`https://wa.me/917870641775?text=${msg}`, '_blank');
