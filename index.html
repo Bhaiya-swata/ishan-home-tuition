@@ -125,54 +125,55 @@
       padding: 6px 12px; border-radius: 8px; font-size: 20px; cursor: pointer;
     }
 
-    /* ================= SLIDESHOW BANNER (CLEAR IMAGE, TEXT BELOW) ================= */
+    /* ================= SLIDESHOW BANNER (ZERO CROP ON MOBILE & DESKTOP) ================= */
     .slider-wrapper {
-      background: var(--emerald-dark);
+      background: #071915;
       width: 100%;
     }
     .slider-section {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 7;
-      max-height: 520px;
-      min-height: 200px;
       overflow: hidden;
-      background: var(--emerald-dark);
+      background: #071915;
     }
     .slide {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transition: opacity 0.65s ease;
-      pointer-events: none;
+      display: none;
+      width: 100%;
+      animation: slideFade 0.45s ease;
     }
     .slide.active {
-      opacity: 1;
-      z-index: 1;
-      pointer-events: auto;
+      display: block;
+    }
+    @keyframes slideFade {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
     }
     .slide img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
+      max-height: 540px;
+      object-fit: contain;
       object-position: center;
+      margin: 0 auto;
+      display: block;
+      background: #071915;
     }
     .slider-btn {
       position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
-      width: 38px; height: 38px; border-radius: 50%;
-      border: 1px solid rgba(255,255,255,0.45); background: rgba(10,33,28,0.65);
-      color: var(--white); font-size: 22px; cursor: pointer; transition: background 0.25s ease;
+      width: 34px; height: 34px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.45); background: rgba(10,33,28,0.68);
+      color: var(--white); font-size: 20px; cursor: pointer; transition: background 0.25s ease;
       display: grid; place-items: center;
     }
     .slider-btn:hover { background: var(--terracotta); }
-    .slider-btn.prev { left: 12px; }
-    .slider-btn.next { right: 12px; }
+    .slider-btn.prev { left: 8px; }
+    .slider-btn.next { right: 8px; }
 
     /* Caption Bar strictly BELOW the image */
     .slide-caption-bar {
       background: #071915;
       color: var(--white);
-      padding: 16px 0 18px;
+      padding: 14px 0 18px;
       border-bottom: 1px solid rgba(255,255,255,0.08);
       text-align: center;
     }
@@ -457,7 +458,7 @@
     .f-info h3 { font-size: 17.5px; color: var(--emerald); line-height: 1.25; }
     .f-info p { font-size: 12.5px; color: var(--terracotta); font-weight: 700; margin-top: 3px; }
 
-    /* ================= GALLERY WITH PHOTOS / VIDEOS TABS ================= */
+    /* ================= GALLERY (12 PHOTOS + VIDEOS TABS) ================= */
     .gallery-tabs {
       display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;
     }
@@ -469,9 +470,9 @@
     .g-tab.active, .g-tab:hover {
       background: var(--emerald); color: var(--white); border-color: var(--emerald);
     }
-    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
     .g-item {
-      border-radius: 16px; overflow: hidden; border: 2px solid var(--white);
+      border-radius: 14px; overflow: hidden; border: 2px solid var(--white);
       box-shadow: var(--shadow); aspect-ratio: 4 / 3; background: var(--emerald-soft);
     }
     .g-item img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; transition: transform 0.4s ease; }
@@ -551,9 +552,9 @@
     .contact-item strong { color: var(--emerald); display: block; }
     .map-frame {
       border-radius: 20px; overflow: hidden; border: 1.5px solid var(--border);
-      box-shadow: var(--shadow); min-height: 280px; background: var(--white);
+      box-shadow: var(--shadow); min-height: 290px; background: var(--white);
     }
-    .map-frame iframe { width: 100%; height: 100%; min-height: 280px; border: 0; }
+    .map-frame iframe { width: 100%; height: 100%; min-height: 290px; border: 0; }
 
     /* ================= FAQ ================= */
     .faq-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 32px; align-items: center; }
@@ -571,7 +572,7 @@
     .faq-item.open .faq-a { display: block; }
     .faq-item.open { border-color: var(--amber); }
 
-    /* ================= MODALS (JOIN AS TUTOR, TERMS, PRIVACY) ================= */
+    /* ================= MODALS ================= */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(10,33,28,0.78);
       backdrop-filter: blur(4px);
@@ -583,7 +584,6 @@
       max-height: 90vh; overflow-y: auto; padding: 28px 24px; position: relative;
       box-shadow: 0 24px 60px rgba(0,0,0,0.4);
     }
-    /* Dark Emerald themed Tutor Registration Popup */
     .modal-box.tutor-modal-dark {
       background: linear-gradient(160deg, var(--emerald-dark) 0%, var(--emerald) 100%);
       color: var(--white);
@@ -674,11 +674,11 @@
 
     /* ================= MOBILE & TABLET RESPONSIVE ================= */
     @media (max-width: 1024px) {
-      .faculty-grid { grid-template-columns: repeat(3, 1fr); }
+      .faculty-grid, .gallery-grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 960px) {
       .hero-grid, .director-card, .about-card, .process-grid, .faq-grid, .contact-grid, .footer-grid, .plans-grid, .gallery-videos.active { grid-template-columns: 1fr; }
-      .highlights-grid, .courses-grid, .detail-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .highlights-grid, .courses-grid, .detail-grid { grid-template-columns: repeat(2, 1fr); }
       .mv-grid { grid-template-columns: 1fr; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-demo { clip-path: polygon(0 0, 100% 0, 100% 97%, 0 100%); padding-bottom: 72px; }
@@ -693,10 +693,9 @@
         text-align: center;
       }
       .nav-links.open { display: flex; }
-      .slider-section { aspect-ratio: 16 / 9; min-height: 190px; }
       .highlights { margin-top: -36px; }
-      .highlights-grid, .courses-grid, .detail-grid, .gallery-grid, .form-grid { grid-template-columns: 1fr; }
-      .faculty-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .highlights-grid, .courses-grid, .detail-grid, .form-grid { grid-template-columns: 1fr; }
+      .faculty-grid, .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
       .f-info { padding: 10px 8px; }
       .f-info h3 { font-size: 15px; }
       .director-card, .about-card, .process-card, .tutor-banner, .contact-card, .areas-box { padding: 22px 18px; }
@@ -731,7 +730,7 @@
     </div>
   </header>
 
-  <!-- ================= TOP PHOTO SLIDESHOW (CLEAR PHOTOS, TEXT BELOW) ================= -->
+  <!-- ================= TOP PHOTO SLIDESHOW (FULL UNCROPPED IMAGES) ================= -->
   <section class="slider-wrapper" id="home">
     <div class="slider-section">
       <div class="slide active">
@@ -1074,7 +1073,7 @@
     </div>
   </section>
 
-  <!-- ================= GALLERY (PHOTOS / VIDEOS TABS) ================= -->
+  <!-- ================= GALLERY (12 PHOTOS + VIDEOS TABS) ================= -->
   <section class="section" id="gallery">
     <div class="container">
       <div class="section-head">
@@ -1084,17 +1083,23 @@
       </div>
 
       <div class="gallery-tabs">
-        <button class="g-tab active" onclick="switchGallery('photos', this)">📷 Photos</button>
+        <button class="g-tab active" onclick="switchGallery('photos', this)">📷 Photos (12)</button>
         <button class="g-tab" onclick="switchGallery('videos', this)">🎬 Videos</button>
       </div>
 
       <div class="gallery-grid" id="galleryPhotos">
-        <div class="g-item"><img src="assets/images/Teachers%20with%20Students.jpeg" alt="Teachers with Students" /></div>
-        <div class="g-item"><img src="assets/images/student1.jpeg" alt="Student 1" /></div>
-        <div class="g-item"><img src="assets/images/student2.jpeg" alt="Student 2" /></div>
-        <div class="g-item"><img src="assets/images/student3.jpeg" alt="Student 3" /></div>
-        <div class="g-item"><img src="assets/images/student4.jpeg" alt="Student 4" /></div>
-        <div class="g-item"><img src="assets/images/student5.jpeg" alt="Student 5" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(1).jpeg" alt="Ishan Home Tuition Gallery 1" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(2).jpeg" alt="Ishan Home Tuition Gallery 2" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(3).jpeg" alt="Ishan Home Tuition Gallery 3" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(4).jpeg" alt="Ishan Home Tuition Gallery 4" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(5).jpeg" alt="Ishan Home Tuition Gallery 5" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(6).jpeg" alt="Ishan Home Tuition Gallery 6" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(7).jpeg" alt="Ishan Home Tuition Gallery 7" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(8).jpeg" alt="Ishan Home Tuition Gallery 8" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(9).jpeg" alt="Ishan Home Tuition Gallery 9" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(10).jpeg" alt="Ishan Home Tuition Gallery 10" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(11).jpeg" alt="Ishan Home Tuition Gallery 11" loading="lazy" /></div>
+        <div class="g-item"><img src="assets/images/gallery%201%20(12).jpeg" alt="Ishan Home Tuition Gallery 12" loading="lazy" /></div>
       </div>
 
       <div class="gallery-videos" id="galleryVideos">
@@ -1195,7 +1200,7 @@
     </div>
   </section>
 
-  <!-- ================= CONTACT & INTERACTIVE GOOGLE MAP ================= -->
+  <!-- ================= CONTACT & EXACT GOOGLE MAPS LINK ================= -->
   <section class="section" id="contact-section">
     <div class="container">
       <div class="section-head">
@@ -1210,11 +1215,11 @@
           <div class="contact-item"><span>☎️</span><div><strong>Alternate Number</strong><a href="tel:+918252236565">+91 8252236565</a></div></div>
           <div class="contact-item"><span>✉️</span><div><strong>Email Address</strong><a href="mailto:Ishanhometuition@gmail.com">Ishanhometuition@gmail.com</a></div></div>
           <div style="margin-top: 8px;">
-            <a href="https://maps.google.com/?q=Surya+Mandir+Anisabad+Patna+Bihar" target="_blank" class="btn btn-primary" style="padding: 10px 20px; font-size: 13.5px;">Get Directions on Google Maps →</a>
+            <a href="https://maps.app.goo.gl/RfHVycGZ2aaPNmmz5?g_st=awb" target="_blank" class="btn btn-primary" style="padding: 10px 20px; font-size: 13.5px;">Open Exact Location on Google Maps →</a>
           </div>
         </div>
         <div class="map-frame">
-          <iframe src="https://maps.google.com/maps?q=Surya%20Mandir%20Anisabad%20Patna%20Bihar&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ishan Home Tuition Location Map"></iframe>
+          <iframe src="https://maps.google.com/maps?q=Ishan%20Home%20Tuition%20Anisabad%20Patna%20Bihar&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ishan Home Tuition Location Map"></iframe>
         </div>
       </div>
     </div>
@@ -1264,27 +1269,21 @@
           <div class="follow-us">
             <span>Follow Us</span>
             <div class="social-row">
-              <!-- Instagram -->
               <a href="https://www.instagram.com/ishanhometuition" target="_blank" class="social-icon" aria-label="Instagram" title="Instagram">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
               </a>
-              <!-- Facebook -->
               <a href="https://www.facebook.com/share/1FQ6cf5nq4/" target="_blank" class="social-icon" aria-label="Facebook" title="Facebook">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
               </a>
-              <!-- YouTube -->
               <a href="https://youtube.com/@ishanhometuition?si=HDxLW4ggpoDEOsjL" target="_blank" class="social-icon" aria-label="YouTube" title="YouTube">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
               </a>
-              <!-- X (Twitter) -->
               <a href="https://x.com/Ishanhometution" target="_blank" class="social-icon" aria-label="X" title="X">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
               </a>
-              <!-- Telegram Channel -->
               <a href="https://t.me/Ishanhometuition" target="_blank" class="social-icon" aria-label="Telegram Channel" title="Telegram Channel">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
               </a>
-              <!-- WhatsApp Channel -->
               <a href="https://whatsapp.com/channel/0029VbDRxJ10lwglGKN6Zn2d" target="_blank" class="social-icon" aria-label="WhatsApp Channel" title="WhatsApp Channel">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.199 1.608 6.026L.054 23.69l5.802-1.522C7.638 23.368 9.79 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.956 0-3.873-.525-5.546-1.518l-.397-.236-3.443.903.919-3.356-.259-.412A9.774 9.774 0 0 1 2.182 12c0-5.414 4.404-9.818 9.818-9.818 2.622 0 5.087 1.021 6.941 2.875 1.855 1.855 2.877 4.32 2.877 6.943 0 5.414-4.404 9.818-9.818 9.818z"/></svg>
               </a>
@@ -1309,7 +1308,7 @@
           <h4>Contact Us</h4>
           <p>
             📍 Opposite Surya Mandir, Anisabad, Patna, Bihar<br />
-            <a href="https://maps.google.com/?q=Surya+Mandir+Anisabad+Patna+Bihar" target="_blank" class="map-link">View on Google Maps →</a>
+            <a href="https://maps.app.goo.gl/RfHVycGZ2aaPNmmz5?g_st=awb" target="_blank" class="map-link">View Exact Location on Google Maps →</a>
           </p>
           <p>📱 WhatsApp: <a href="tel:+917870641775">+91 7870641775</a></p>
           <p>☎️ Alternate: <a href="tel:+918252236565">+91 8252236565</a></p>
@@ -1322,7 +1321,7 @@
     </div>
   </footer>
 
-  <!-- ================= JOIN AS A TUTOR POPUP MODAL (IN OUR THEME) ================= -->
+  <!-- ================= JOIN AS A TUTOR POPUP MODAL ================= -->
   <div class="modal-backdrop" id="tutorModal">
     <div class="modal-box tutor-modal-dark">
       <button class="modal-close" onclick="closeModal('tutorModal')">×</button>
